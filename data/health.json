@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-02T03:01:13.946Z",
-  "durationMs": 69558,
+  "lastRun": "2026-12-03T03:01:02.524Z",
+  "durationMs": 57249,
   "sources": {
     "cboe": {
       "success": false,
@@ -15,7 +15,7 @@
     "yahoo": {
       "success": false,
       "lastValue": null,
-      "error": "Request timeout",
+      "error": "HTTP 403",
       "rateLimitHits": 0
     }
   }

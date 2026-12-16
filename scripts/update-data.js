@@ -13,11 +13,15 @@ const METRIC_RANGES = {
     cta: { min: 0, max: 100, unit: 'th' },
     cash: { min: 0, max: 20, unit: '%' },
     levEtfAum: { min: 0, max: 500, unit: '$B' },
-    streetGamma: { min: -30, max: 30, unit: '$B/1%' },
+    streetGamma: { min: -300, max: 300, unit: '$B/1%' },
     sox: { min: 0, max: 50, unit: '%' },
     ndx: { min: -50, max: 50, unit: '%' },
     russell2000: { min: -50, max: 50, unit: '%' }
 };
+
+// Only these metrics are written by the automated run. SOX/NDX/RUT use
+// drawdown / YTD definitions in the dashboard, not the 5-day change fetched here.
+const AUTO_KEYS = ['vix', 'fearGreed'];
 
 // Track health per source
 const health = {
@@ -316,6 +320,7 @@ async function main() {
     const updatedMetrics = { ...currentData.metrics };
 
     Object.entries(fetchedData).forEach(([key, result]) => {
+        if (!AUTO_KEYS.includes(key)) return;
         if (result.value !== null && updatedMetrics[key]) {
             const oldValue = updatedMetrics[key].value;
             updatedMetrics[key] = {
@@ -329,14 +334,20 @@ async function main() {
         }
     });
 
+    // lastUpdated is the single as-of date of a full dashboard refresh and is
+    // never changed by this script. A partial or failed run only records autoRefresh.
     const updatedData = {
         ...currentData,
-        lastUpdated: today,
+        autoRefresh: {
+            at: today,
+            updated: AUTO_KEYS.filter(k => fetchedData[k]),
+            failed: AUTO_KEYS.filter(k => !fetchedData[k])
+        },
         metrics: updatedMetrics
     };
 
     fs.writeFileSync(dataPath, JSON.stringify(updatedData, null, 2));
-    console.log('\nmarket-data.json updated.');
+    console.log('\nmarket-data.json updated (lastUpdated unchanged).');
 
     validateMarketData(updatedData);
 

@@ -41,19 +41,19 @@
     },
     "treasury": {
       "name": "US Treasury Daily Par Yield Curve (CMT)",
-      "observedAt": "2026-12-09",
+      "observedAt": "2026-12-17",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
       "quality": "official close"
     },
     "finance_daily": {
       "name": "Finance connector daily closes (DX-Y.NYB; GCUSD continuous gold futures; CLUSD continuous WTI futures; BTCUSD UTC daily)",
-      "observedAt": "2026-12-09",
+      "observedAt": "2026-12-17",
       "url": null,
       "quality": "provider close; continuous-contract roll basis unverified; differs from spot quotes"
     },
     "fred_hy": {
       "name": "FRED ICE BofA US High Yield OAS (BAMLH0A0HYM2)",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "quality": "official series; 1-session lag"
     }
@@ -279,73 +279,102 @@
   "crossAssets": [
     {
       "name": "US 2Y yield",
-      "value": 4.78,
+      "value": 4.81,
       "unit": "%",
-      "weekChange": -8,
-      "changeUnit": "bp vs 2026-12-02",
-      "observedAt": "2026-12-09",
+      "weekChange": 3,
+      "changeUnit": "bp vs 2026-12-10",
+      "observedAt": "2026-12-17",
       "source": "treasury",
       "quality": "official CMT"
     },
     {
       "name": "US 10Y yield",
-      "value": 4.92,
+      "value": 4.99,
       "unit": "%",
-      "weekChange": -15,
-      "changeUnit": "bp vs 2026-12-02",
-      "observedAt": "2026-12-09",
+      "weekChange": 6,
+      "changeUnit": "bp vs 2026-12-10",
+      "observedAt": "2026-12-17",
       "source": "treasury",
       "quality": "official CMT"
     },
     {
       "name": "US Dollar Index",
-      "value": 104.58,
+      "value": 106.03,
       "unit": "",
-      "weekChange": -0.25,
-      "changeUnit": "% vs 2026-12-02",
-      "observedAt": "2026-12-09",
+      "weekChange": 0.34,
+      "changeUnit": "% vs 2026-12-10",
+      "observedAt": "2026-12-17",
       "source": "finance_daily"
     },
     {
       "name": "Gold (continuous futures)",
-      "value": 3801.8,
+      "value": 3734.6,
       "unit": "USD/oz",
-      "weekChange": 3.32,
-      "changeUnit": "% vs 2026-12-02",
-      "observedAt": "2026-12-09",
+      "weekChange": -0.3,
+      "changeUnit": "% vs 2026-12-10",
+      "observedAt": "2026-12-17",
       "source": "finance_daily",
-      "quality": "Dec 10 row intraday, not used"
+      "quality": "Dec 18 row intraday, not used"
     },
     {
       "name": "Oil (WTI continuous futures)",
-      "value": 82.01,
+      "value": 80.91,
       "unit": "USD/bbl",
-      "weekChange": -5.72,
-      "changeUnit": "% vs 2026-12-02",
-      "observedAt": "2026-12-09",
+      "weekChange": -1.22,
+      "changeUnit": "% vs 2026-12-10",
+      "observedAt": "2026-12-17",
       "source": "finance_daily"
     },
     {
       "name": "Bitcoin",
-      "value": 50224,
+      "value": 45651,
       "unit": "USD (UTC daily close)",
-      "weekChange": -14.69,
-      "changeUnit": "% vs 2026-12-02",
-      "observedAt": "2026-12-09",
+      "weekChange": -2.66,
+      "changeUnit": "% vs 2026-12-10",
+      "observedAt": "2026-12-17",
       "source": "finance_daily",
-      "quality": "Provider revised Dec 3 to 52786.49 (was 53651.32)"
+      "quality": "Provider revised Dec 9 to 50389.63 (was 50223.6)"
     },
     {
       "name": "Credit spread (US HY OAS)",
-      "value": 360,
+      "value": 365,
       "unit": "bp",
-      "weekChange": 9,
-      "changeUnit": "bp vs 2026-12-01",
-      "observedAt": "2026-12-08",
-      "source": "fred_hy"
+      "weekChange": 5,
+      "changeUnit": "bp vs 2026-12-08",
+      "observedAt": "2026-12-09",
+      "source": "fred_hy",
+      "quality": "STALE — FRED request timed out this run; last value retrieved Dec 11"
     }
   ],
   "events": [
+    {
+      "title": "美股急彈：標普單日+3.19%，晶片股領漲",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17 (publisher date)",
+      "source": "AP（替代來源；華爾街見聞未取得）",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-b2472dc7c7411c261a8b7c7834f58d33",
+      "event": "標普+3.19%報7,196.60（今年第二大單日升幅），納指+4.14%，羅素2000 +2.34%；NVDA、AMD升逾11%，SOX +8.6%；VIX跌至20.38。",
+      "hypothesis": "負gamma下空倉回補＋12/18月度期權到期前的反彈；未見基本面催化確認，屬技術性反彈假設。",
+      "initial": "Dec17 SPY +3.30%、SOX +8.65%、VIX -14%。",
+      "follow1": null,
+      "follow5": null,
+      "followStatus": "pending (+1 = Dec 18, +5 = Dec 24)",
+      "invalidation": "SPX 回落至 6,974（12/16 收市）以下。"
+    },
+    {
+      "title": "標普單日跌2.9%，近95%成份股下跌",
+      "eventDate": "2026-12-10",
+      "publishedAt": "2026-12-10 (publisher date)",
+      "source": "財華網（替代來源）",
+      "url": "https://fortuneinsight.com/web/instant-news/8298765/%E7%BE%8E%E8%82%A1%EF%BD%9C%E9%80%9A%E8%84%B9%E6%86%82%E6%85%AE%E9%87%8D%E7%87%83-%E7%BE%8E%E8%82%A1%E9%A1%AF%E8%91%97%E4%B8%8B%E6%8C%AB/",
+      "event": "通脹憂慮重燃，標普-2.91%報7,046.57、道指-3.13%、納指-3.03%；近95%成份股下跌，AI股受壓，博通業績強勁逆市上升。",
+      "hypothesis": "加息後點陣圖偏鷹＋AI估值壓力疊加負gamma，觸發廣泛去風險。",
+      "initial": "Dec10 SPY -2.93%、VIX 26.23、DXY +1.0%。",
+      "follow1": 0.25,
+      "follow5": 2.22,
+      "followStatus": "+1: SPY Dec10 703.50→Dec11 705.29 +0.25%；+5: Dec10→Dec17 719.14 +2.22%。",
+      "invalidation": "SPX 收復 7,258（12/9 收市）——12/17 收 7,196.60 未觸發。"
+    },
     {
       "title": "聯儲局加息25bp，點陣圖示意2027年再加兩次",
       "eventDate": "2026-12-09",
@@ -355,9 +384,9 @@
       "event": "FOMC一致加息至4.00–4.25%，年內第二次；點陣圖2027年底中位數4.6%（再加兩次），中性利率估算升至3.4%。三大指數盤中跌逾1%後收平：標普+0.01%報7,258.07；NVDA +2.28%、美光+11%。",
       "hypothesis": "鷹派點陣圖已大致定價；沃什稱通脹未惡化令市場收復跌幅，但較長時間高息壓估值。",
       "initial": "Dec9 SPY +0.05%、VIX 20.73、2Y 4.78%（-5bp）、10Y 4.92%（-9bp）。",
-      "follow1": null,
-      "follow5": null,
-      "followStatus": "pending (+1 = Dec 10, +5 = Dec 16)",
+      "follow1": -2.93,
+      "follow5": -3.95,
+      "followStatus": "+1: SPY Dec9 724.75→Dec10 703.50 -2.93%；+5: Dec9→Dec16 696.15 -3.95%。失效條件（SPX跌穿7,200）已於Dec10觸發。",
       "invalidation": "2Y 重上 4.86% 以上且 SPX 跌穿 7,200（12/9 盤中低 7,199.59）。"
     },
     {
@@ -370,8 +399,8 @@
       "hypothesis": "就業轉弱未改變加息預期，形成增長放緩＋政策收緊組合，AI估值首當其衝。",
       "initial": "Dec4 SPY -1.50%、SOX -6.40%、VIX 21.67、BTC 45,409。",
       "follow1": -0.95,
-      "follow5": null,
-      "followStatus": "+1: SPY Dec4 728.08→Dec7 721.14 -0.95%；+5 pending (Dec 11)。",
+      "follow5": -3.13,
+      "followStatus": "+1: SPY Dec4→Dec7 -0.95%；+5: Dec4 728.08→Dec11 705.29 -3.13%。",
       "invalidation": "SOX 收復 10,002（12/3 收市）。"
     },
     {
@@ -384,8 +413,8 @@
       "hypothesis": "晶片板塊由NVDA單一風險轉為板塊內輪動；加密資產下跌反映風險偏好分化而非全面去槓桿。",
       "initial": "Dec3 SPY +0.04%、SOX +3.90%、NVDA -0.76%、BTC 53,651、VIX 18.46。",
       "follow1": -1.5,
-      "follow5": null,
-      "followStatus": "+1: SPY Dec3 739.18→Dec4 728.08 -1.50%（NVDA -7.81%）；+5 pending (Dec 10)。",
+      "follow5": -4.83,
+      "followStatus": "+1: SPY Dec3→Dec4 -1.50%；+5: Dec3 739.18→Dec10 703.50 -4.83%。",
       "invalidation": "SOX 跌返 9,626（12/2收市）以下，或 12/9 議息後 SPX 跌穿 7,297。"
     },
     {
@@ -517,7 +546,7 @@
   ],
   "refresh": {
     "mode": "manual evidence-based data refresh only; no code, schedule or scoring policy change",
-    "lastAttempt": "2026-12-10 daily (Dec 9 close). Saturday Dec 5 weekly update NOT completed (run interrupted); sector/theme/breadth tables and hedge-fund file remain week ending 2026-11-27 — STALE.",
+    "lastAttempt": "2026-12-18 daily (Dec 17 close). Runs Dec 11–17 not completed; Saturday Dec 5 and Dec 12 weekly updates NOT completed — sector/theme/breadth tables and hedge-fund file remain week ending 2026-11-27 — STALE.",
     "errors": [
       "CTA percentile/AUM/vol-target and constituent breadth remain unverified.",
       "Hedge fund latest leverage is a November MTD report, not a verified Nov20-versus-Nov13 weekly pair.",

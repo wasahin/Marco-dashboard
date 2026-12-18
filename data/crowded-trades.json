@@ -1,0 +1,13 @@
+{
+ "schemaVersion": 1,
+ "reviewedAt": "2026-12-18",
+ "note": "人工核實快照；5日/20日數字大部分截至約 2026-12-05，唔係今日。完整 Goldman 擠迫籃子逐項回報屬付費數據，未能取得。Informational only，不計入風險計分。",
+ "rows": [
+  {"name": "美元 (USD)", "evidence": "倉位 99 百分位，連升 7 周", "d5": null, "d20": null},
+  {"name": "Tech / AI 大型股", "evidence": "HF 淨配置 23.5%（Oct 15，90 百分位）；Oct 以十年最快速度減倉", "d5": null, "d20": null},
+  {"name": "半導體", "evidence": "HF 美元減倉最大；槓桿偏高", "d5": null, "d20": -12.5, "d20Note": "約 -12.5%（ETF，約 3 周）"},
+  {"name": "HF VIP 最愛股", "evidence": "前 10 持倉佔多數基金 70%；擠迫指數歷史新高", "d5": null, "d20": null, "d20Note": "6 個月跑輸 S&P 14pp；YTD -3%"},
+  {"name": "Cybersecurity", "evidence": "急升，可能新興擠迫", "d5": 18.52, "d20": 33.4},
+  {"name": "量子 / 記憶體 / AI 光纖 / 光通訊", "evidence": "主題籃子強勢", "d5": null, "d20": null, "d5Note": "量子 +22.59%、記憶體 +10.13%、AI fabric +8.01%、光通訊 +4.85%"}
+ ]
+}

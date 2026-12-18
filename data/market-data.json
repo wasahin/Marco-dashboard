@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "metrics": {
     "bofa": {
       "value": 7.1,
@@ -9,17 +9,17 @@
       "status": "neutral"
     },
     "fearGreed": {
-      "value": 32.03,
+      "value": 40.43,
       "label": "CNN Fear & Greed",
       "unit": "/100",
-      "description": "CNN API score 32.03 'fear', timestamp 2026-12-17T23:24:15Z (after Dec 17 close); previous_close 22.57, 1 week ago 24.49. Neutral under rule. https://production.dataviz.cnn.io/index/fearandgreed/graphdata",
+      "description": "CNN API score 40.43 'fear', timestamp 2026-12-18T23:21:43Z (after Dec 18 close); previous_close 32.03, 1 week ago 27.8. Neutral under rule. https://production.dataviz.cnn.io/index/fearandgreed/graphdata",
       "status": "neutral"
     },
     "vix": {
-      "value": 20.38,
+      "value": 17.39,
       "label": "VIX Index",
       "unit": "",
-      "description": "Dec 17 close 20.38 (Dec 16 23.77; Dec 10 high-close 26.23). Neutral. Finance connector daily history.",
+      "description": "Dec 18 close 17.39 (Dec 17 20.38). Neutral. Finance connector daily history.",
       "status": "neutral"
     },
     "aaii": {
@@ -51,32 +51,32 @@
       "status": "neutral"
     },
     "streetGamma": {
-      "value": -83.53,
+      "value": -24.25,
       "label": "Street Gamma Position",
       "unit": "$B/1%",
-      "description": "SquawkFlow full-chain estimate computed Dec 17 08:15 ET from Dec 16 settled OI, spot 6,974.08: -$83.53B per 1%; flip 7,273, call wall 7,600, put wall 6,900. PRE-OPEN snapshot; SPX then rallied +3.19% to 7,196.60 (still below flip). CONFLICT: SquawkFlow heatmap -$69.0B (same OI); Bullflow +$7.12B at 16:01 ET (volume-sensitive intraday book); Sikuli -$7.0B (15:55 ET). Not averaged. https://squawkflow.com/gex",
+      "description": "SquawkFlow full-chain estimate computed Dec 18 08:15 ET from Dec 17 settled OI, spot 7,196.60: -$24.25B per 1%; flip 7,249, call wall 7,400, put wall 7,000. PRE-OPEN, pre-quad-witching snapshot; SPX closed 7,301.33 above flip. CONFLICT: SquawkFlow heatmap -$23.4B (excl. Dec 18 expiry); Bullflow -$29.42B at 16:01 ET; ZeroGEX +$11.89B (13:23 ET); GEXHorizon +$16.30B. Not averaged. https://squawkflow.com/gex",
       "status": "neutral"
     },
     "sox": {
-      "value": 30.54,
+      "value": 30.44,
       "label": "SOX Drawdown",
       "unit": "%",
-      "description": "Dec 17 SOX close 10180.03; 52-week high 14655.29; drawdown 30.54%. Finance connector daily history.",
+      "description": "Dec 18 SOX close 10194.41; 52-week high 14655.29; drawdown 30.44%. CONFLICT: cnyes cites closing high 14,634.72 (Jun 22) — kept established 14655.29 base. Finance connector.",
       "status": "bearish"
     },
     "ndx": {
-      "value": -12.61,
+      "value": -11.27,
       "label": "NDX Performance",
       "unit": "%",
       "drawdownNote": "% below 52wk high",
-      "description": "Dec 17 NDX close 27406.29; 52-week high 31361.37; -12.61%. Finance connector daily history.",
+      "description": "Dec 18 NDX close 27826.76; 52-week high 31361.37; -11.27%. Finance connector daily history.",
       "status": "neutral"
     },
     "russell2000": {
-      "value": 7.49,
+      "value": 8.27,
       "label": "Russell 2000 YTD",
       "unit": "%",
-      "description": "Dec 17 RUT close 2667.86; 2025 close 2481.91; YTD +7.49%. Finance connector daily history.",
+      "description": "Dec 18 RUT close 2687.17; 2025 close 2481.91; YTD +8.27%. Finance connector daily history.",
       "status": "neutral"
     }
   },
@@ -90,6 +90,7 @@
     "title": "Yellow Zone — legacy colour; score unverified",
     "advice": "DO NOT TREAT LEGACY YELLOW AS AN ALL-CLEAR. As of Dec 15: SPY 688.57, S&P 500 at its lowest close since April after a Fed hike on Dec 9 and a firm PPI; SPY -4.94% for the week and -8.72% for the month; all 11 sector ETFs fell for the week. SOX drawdown 39.68% and cash 3.5% meet bearish metric rules; dealer gamma is negative (-US$98.29B). VIX 25.40, CNN 22 and BofA 6.1 sit in neutral bands. The four-category score formulas remain unverified; the legacy colour is preserved for schema compatibility, not a newly computed total. CTA percentile and vol-target remain stale or unverified. Do not equate oversold with a valid VCP entry.",
     "details": [
+      "2026-12-19 refresh (Dec 18 close, quad witching): VIX 17.39, F&G 40.4 neutral, AAII -1.0; SOX drawdown 30.4% and FMS cash 3.5% bearish. Regime colour NOT recomputed — PROVISIONAL.",
       "2026-12-18 refresh (Dec 17 close, SPX +3.19% rebound): VIX 20.38, F&G 32.0 neutral, AAII -1.0; SOX drawdown 30.5% and FMS cash 3.5% bearish. Regime colour NOT recomputed — PROVISIONAL.",
       "2026-12-10 refresh (Dec 9 close, FOMC +25bp): VIX 20.73, F&G 28.8 neutral; SOX drawdown 37.0% and FMS cash 3.6% bearish. Regime colour NOT recomputed — PROVISIONAL.",
       "2026-12-04 refresh (Dec 3 close): VIX 18.46, F&G 47.2, AAII +8.0 all neutral; SOX drawdown 31.8% and FMS cash 3.6% bearish. Regime colour NOT recomputed — PROVISIONAL.",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "preparedAt": "2026-12-19",
-  "priceAsOf": "2026-12-18",
+  "preparedAt": "2026-12-22",
+  "priceAsOf": "2026-12-21",
   "period": {
     "weekStart": "2026-12-11",
     "monthStart": "2026-11-18",
@@ -41,19 +41,19 @@
     },
     "treasury": {
       "name": "US Treasury Daily Par Yield Curve (CMT)",
-      "observedAt": "2026-12-18",
+      "observedAt": "2026-12-21",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
       "quality": "official close"
     },
     "finance_daily": {
       "name": "Finance connector daily closes (DX-Y.NYB; GCUSD continuous gold futures; CLUSD continuous WTI futures; BTCUSD UTC daily)",
-      "observedAt": "2026-12-18",
+      "observedAt": "2026-12-21",
       "url": null,
       "quality": "provider close; continuous-contract roll basis unverified; differs from spot quotes"
     },
     "fred_hy": {
       "name": "FRED ICE BofA US High Yield OAS (BAMLH0A0HYM2)",
-      "observedAt": "2026-12-17",
+      "observedAt": "2026-12-18",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "quality": "official series; 1-session lag"
     }
@@ -279,73 +279,90 @@
   "crossAssets": [
     {
       "name": "US 2Y yield",
-      "value": 4.81,
+      "value": 4.86,
       "unit": "%",
-      "weekChange": 7,
-      "changeUnit": "bp vs 2026-12-11",
-      "observedAt": "2026-12-18",
+      "weekChange": 5,
+      "changeUnit": "bp 1D vs 2026-12-18 (daily refresh)",
+      "observedAt": "2026-12-21",
       "source": "treasury",
       "quality": "official CMT"
     },
     {
       "name": "US 10Y yield",
-      "value": 4.98,
+      "value": 5.02,
       "unit": "%",
-      "weekChange": 10,
-      "changeUnit": "bp vs 2026-12-11",
-      "observedAt": "2026-12-18",
+      "weekChange": 4,
+      "changeUnit": "bp 1D vs 2026-12-18 (daily refresh)",
+      "observedAt": "2026-12-21",
       "source": "treasury",
       "quality": "official CMT"
     },
     {
       "name": "US Dollar Index",
-      "value": 106.44,
+      "value": 106.135,
       "unit": "",
-      "weekChange": 0.88,
-      "changeUnit": "% vs 2026-12-11",
-      "observedAt": "2026-12-18",
-      "source": "finance_daily"
+      "weekChange": -0.15,
+      "changeUnit": "% 1D vs 2026-12-18 (daily refresh)",
+      "observedAt": "2026-12-21",
+      "source": "finance_daily",
+      "quality": "Provider revised Dec 18 to 106.29"
     },
     {
       "name": "Gold (continuous futures)",
-      "value": 3675.1,
+      "value": 3634.7,
       "unit": "USD/oz",
-      "weekChange": -1.83,
-      "changeUnit": "% vs 2026-12-11",
-      "observedAt": "2026-12-18",
+      "weekChange": -1.17,
+      "changeUnit": "% 1D vs 2026-12-18 (daily refresh)",
+      "observedAt": "2026-12-21",
       "source": "finance_daily",
-      "quality": "Provider revised Dec 17 to 3714.2 (was 3734.6)"
+      "quality": "Provider revised Dec 18 to 3677.9"
     },
     {
       "name": "Oil (WTI continuous futures)",
-      "value": 80.69,
+      "value": 81.81,
       "unit": "USD/bbl",
-      "weekChange": 4.52,
-      "changeUnit": "% vs 2026-12-11",
-      "observedAt": "2026-12-18",
-      "source": "finance_daily"
+      "weekChange": 1.39,
+      "changeUnit": "% 1D vs 2026-12-18 (daily refresh)",
+      "observedAt": "2026-12-21",
+      "source": "finance_daily",
+      "quality": "Provider revised Dec 18 to 80.69"
     },
     {
       "name": "Bitcoin",
-      "value": 45803,
+      "value": 45091.68,
       "unit": "USD (UTC daily close)",
-      "weekChange": -2.4,
-      "changeUnit": "% vs 2026-12-11",
-      "observedAt": "2026-12-18",
+      "weekChange": -1.26,
+      "changeUnit": "% 1D vs 2026-12-18 (daily refresh)",
+      "observedAt": "2026-12-21",
       "source": "finance_daily",
-      "quality": "Provider revised Dec 17 to 44784.45 (was 45651.13)"
+      "quality": "Provider revised Dec 18 to 45667.97"
     },
     {
       "name": "Credit spread (US HY OAS)",
-      "value": 371,
+      "value": 365,
       "unit": "bp",
-      "weekChange": -5,
-      "changeUnit": "bp vs 2026-12-10",
-      "observedAt": "2026-12-17",
-      "source": "fred_hy"
+      "weekChange": -6,
+      "changeUnit": "bp vs 2026-12-17",
+      "observedAt": "2026-12-18",
+      "source": "fred_hy",
+      "quality": "FRED BAMLH0A0HYM2; Dec 21 not yet published"
     }
   ],
   "events": [
+    {
+      "title": "Anthropic納指100首日跌4%，美股仍四連升；10年期收益率破5%",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21 (publisher date)",
+      "source": "The Closing Print / AP（替代來源；華爾街見聞未取得）",
+      "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-21/",
+      "event": "標普+0.66%報7,349.16（四連升）、納指+0.52%、羅素+0.32%；Anthropic納入納指100首日-4.24%；10年期國債5.02%（財政部CMT）；SOX -0.67%。",
+      "hypothesis": "聖誕短週低成交下正gamma壓波動、指數續靠近7,400 call wall；長息升穿5%係估值逆風，12/23 PCE決定方向。",
+      "initial": "Dec21 SPY +0.56%、VIX 17.00、SPX收於SquawkFlow flip 7,305之上。",
+      "follow1": null,
+      "follow5": null,
+      "followStatus": "pending (+1 = Dec 22, +5 = Dec 29)",
+      "invalidation": "10年期收益率續升而SPX收市跌穿7,305 flip及7,301.33（12/18收市）。"
+    },
     {
       "title": "紀錄級四巫日平穩過渡，標普連升三日重上7,300",
       "eventDate": "2026-12-18",
@@ -355,9 +372,9 @@
       "event": "約8.3萬億美元期權到期（Asym Research估算，紀錄），標普+1.46%報7,301.33、納指+1.92%；密大信心終值56.4、通脹預期回落；美光業績後跌逾6%，SOX僅+0.14%；Anthropic +12.8%。",
       "hypothesis": "到期後gamma重置、空倉回補延續；但Williams仍主張再收緊，12/23 PCE係下一關。",
       "initial": "Dec18 SPY +1.15%、VIX 17.39（11/23以來最低）、SPX升穿SquawkFlow flip 7,249。",
-      "follow1": null,
+      "follow1": 0.56,
       "follow5": null,
-      "followStatus": "pending (+1 = Dec 21, +5 = Dec 28)",
+      "followStatus": "+1: SPY Dec18 727.39→Dec21 731.48 +0.56%；+5 pending (Dec 28)。",
       "invalidation": "SPX 跌返 7,249 flip 以下並收市低於 7,196.60（12/17 收市）。"
     },
     {
@@ -559,7 +576,7 @@
   ],
   "refresh": {
     "mode": "manual evidence-based data refresh only; no code, schedule or scoring policy change",
-    "lastAttempt": "2026-12-19 daily (Dec 18 close) + full weekly (week Dec 11–18, 1M base Nov 18). Dec 5 and Dec 12 weekly updates were missed.",
+    "lastAttempt": "2026-12-22 daily (Dec 21 close). Weekly sections unchanged from 2026-12-19 (week Dec 11–18).",
     "errors": [
       "CTA percentile/AUM/vol-target and constituent breadth remain unverified.",
       "Hedge fund latest leverage is a November MTD report, not a verified Nov20-versus-Nov13 weekly pair.",

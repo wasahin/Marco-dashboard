@@ -2,6 +2,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 const file = path.join(__dirname, '..', 'index.html');
 let html = fs.readFileSync(file, 'utf8');
+if (html.includes('id="marco-dashboard-app"')) {
+  process.exit(0);
+}
 const loaders = [
   ['market-overview-loader', 'src/market-overview.js'],
   ['hedge-fund-loader', 'src/hedge-fund-exposure.js'],

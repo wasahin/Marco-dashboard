@@ -121,9 +121,8 @@
         .metric-source { margin-top: 6px; }
         .metric-source summary { cursor: pointer; font-size: .74rem; color: var(--text-muted); }
 
-        .page-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
-        .main-col, .side-col { min-width: 0; }
-        .side-col { position: sticky; top: 16px; }
+        .page-stack { display: flex; flex-direction: column; gap: 0; }
+        .positioning-group { margin-bottom: 8px; }
 
         .card {
             background: var(--card-bg); border: var(--card-border); border-radius: 16px;
@@ -205,8 +204,6 @@
         .health-badge:hover .tooltip { display: block; }
 
         @media (max-width: 1100px) {
-            .page-grid { grid-template-columns: 1fr; }
-            .side-col { position: static; order: -1; }
             .bucket-row, .structure-grid { grid-template-columns: 1fr; }
             .masthead { flex-direction: column; align-items: flex-start; }
             .masthead-right { align-items: flex-start; text-align: left; }
@@ -253,41 +250,40 @@
 
         <div id="regimeMount"></div>
 
-        <div class="page-grid">
-            <div class="main-col">
-                <div class="bucket-row">
-                    <section class="card" id="sentimentCard">
-                        <div class="card-header"><div>
-                            <p class="card-category">Sentiment</p>
-                            <h2 class="card-title">Sentiment</h2>
-                        </div></div>
-                        <div id="sentimentMetrics"></div>
-                    </section>
-                    <section class="card" id="flowCard">
-                        <div class="card-header"><div>
-                            <p class="card-category">Flow</p>
-                            <h2 class="card-title">Flow</h2>
-                        </div></div>
-                        <div id="flowMetrics"></div>
-                    </section>
-                    <section class="card" id="positioningCard">
-                        <div class="card-header"><div>
-                            <p class="card-category">Position</p>
-                            <h2 class="card-title">Positioning</h2>
-                        </div></div>
-                        <div id="positionMetrics"></div>
-                    </section>
-                </div>
+        <div class="page-stack">
+            <div class="bucket-row">
+                <section class="card" id="sentimentCard">
+                    <div class="card-header"><div>
+                        <p class="card-category">Sentiment</p>
+                        <h2 class="card-title">Sentiment</h2>
+                    </div></div>
+                    <div id="sentimentMetrics"></div>
+                </section>
+                <section class="card" id="flowCard">
+                    <div class="card-header"><div>
+                        <p class="card-category">Flow</p>
+                        <h2 class="card-title">Flow</h2>
+                    </div></div>
+                    <div id="flowMetrics"></div>
+                </section>
+                <section class="card" id="positioningCard">
+                    <div class="card-header"><div>
+                        <p class="card-category">Positioning</p>
+                        <h2 class="card-title">Positioning</h2>
+                    </div></div>
+                    <div id="positionMetrics"></div>
+                </section>
+            </div>
 
-                <div id="structureMount"></div>
-                <div id="overviewMount"></div>
+            <div class="positioning-group" id="positioningGroup">
                 <div id="positioningMount"></div>
                 <div id="crowdedMount"></div>
                 <div id="hedgeMount"></div>
             </div>
-            <div class="side-col">
-                <div id="researchMount"></div>
-            </div>
+
+            <div id="structureMount"></div>
+            <div id="overviewMount"></div>
+            <div id="researchMount"></div>
         </div>
 
         <footer>

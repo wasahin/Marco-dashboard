@@ -164,10 +164,6 @@
   }
 
   function renderFlow(m, positioning) {
-    const street = m?.streetGamma;
-    const streetVal = street && !isMissing(street.value)
-      ? `${street.value < 0 ? '−' : '+'}$${Math.abs(street.value).toFixed(2)}`
-      : UNAVAILABLE;
     const retail = positioning?.retail;
     const ctaUnranked = (positioning?.unranked || []).find(r => r.typeKey === 'cta');
     const retailHtml = retail?.items?.length
@@ -175,14 +171,6 @@
          <p class="metric-description">${esc(retail.note || '')} Source: ${esc(retail.sourceName || UNAVAILABLE)} · as-of ${esc(retail.asOf || UNAVAILABLE)}</p>`
       : `<p class="metric-description">${UNAVAILABLE}</p>`;
     return `
-      ${metricBlock({
-        label: 'Street Gamma (hedging flow, not cash equity flow)',
-        valueHtml: streetVal,
-        unit: street && !isMissing(street.value) ? 'B per 1% SPX' : '',
-        unscored: true,
-        stale: staleFlag(street),
-        description: street?.description || UNAVAILABLE
-      })}
       <article class="metric-item">
         <div class="metric-header"><span class="metric-label">US equity cash flow</span></div>
         <p class="metric-value">${UNAVAILABLE}</p>
@@ -203,6 +191,10 @@
     const cta = m?.cta;
     const cash = m?.cash;
     const lev = m?.levEtfAum;
+    const street = m?.streetGamma;
+    const streetVal = street && !isMissing(street.value)
+      ? `${street.value < 0 ? '−' : '+'}$${Math.abs(street.value).toFixed(2)}`
+      : UNAVAILABLE;
     return `
       ${metricBlock({
         label: 'CTA Exposure Percentile',
@@ -227,6 +219,14 @@
         unscored: true,
         stale: staleFlag(lev),
         description: lev?.description || UNAVAILABLE
+      })}
+      ${metricBlock({
+        label: 'Street Gamma (hedging flow, not cash equity flow)',
+        valueHtml: streetVal,
+        unit: street && !isMissing(street.value) ? 'B per 1% SPX' : '',
+        unscored: true,
+        stale: staleFlag(street),
+        description: street?.description || UNAVAILABLE
       })}
       ${metricBlock({
         label: 'Dealer Gamma',

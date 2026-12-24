@@ -2,14 +2,17 @@
  * Cloudflare Worker — Marco Dashboard API
  *
  * Routes:
- *   POST /api/refresh  — fetch CBOE/CNN/Yahoo data, push to GitHub
- *   GET  /api/health   — return last refresh status
+ *   POST /api/refresh   — fetch CBOE/CNN/Yahoo data, push to GitHub
+ *   GET  /api/research  — free no-key company lookup (Yahoo / SEC / Wikipedia)
+ *   GET  /api/health    — return last refresh status
  *   *    — fall through to static assets
  *
  * Setup:
  *   npx wrangler secret put GITHUB_TOKEN
  *   (use a GitHub PAT with `repo` scope)
  */
+
+import { researchCompany } from './src/research-api.mjs';
 
 const GITHUB_OWNER = 'wasahin';
 const GITHUB_REPO = 'Marco-dashboard';
@@ -281,6 +284,18 @@ export default {
                 return json({ error: 'Method not allowed. Use POST.' }, 405);
             }
             return handleRefresh(request, env);
+        }
+
+        if (url.pathname === '/api/research') {
+            if (request.method !== 'GET') {
+                return json({ error: 'Method not allowed. Use GET.' }, 405);
+            }
+            try {
+                const result = await researchCompany(url.searchParams.get('q') || '');
+                return json(result, result.ok === false ? 400 : 200);
+            } catch (err) {
+                return json({ ok: false, error: err.message || 'Research lookup failed' }, 502);
+            }
         }
 
         // Everything else → static assets

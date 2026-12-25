@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "preparedAt": "2026-12-22",
-  "priceAsOf": "2026-12-21",
+  "preparedAt": "2026-12-26",
+  "priceAsOf": "2026-12-24",
   "period": {
-    "weekStart": "2026-12-11",
-    "monthStart": "2026-11-18",
-    "end": "2026-12-18"
+    "weekStart": "2026-12-18",
+    "monthStart": "2026-11-24",
+    "end": "2026-12-24"
   },
-  "priceBasis": "Provider daily close, not verified total return. 1W = 2026-12-11 close → 2026-12-18 close (full 5-session week Dec14–18; Dec 18 quad-witching). 1M base 2026-11-18 close. pp=arithmetic difference. Sector weekly benchmark VOO; theme/monthly benchmark SPY. SPY/VOO weekly returns differ by 0.30pp (3.13 vs 3.43); cause unverified, not corrected.",
+  "priceBasis": "Provider daily close, not verified total return. 1W = 2026-12-18 close → 2026-12-24 close (holiday-shortened 4-session week Dec 21–24; Dec 24 half-day, Dec 25 closed). 1M base 2026-11-24 close. pp=arithmetic difference. Sector weekly benchmark VOO; theme/monthly benchmark SPY. SPY/VOO weekly returns differ by 0.28pp (1.77 vs 1.49); cause unverified, not corrected.",
   "sources": {
     "finance": {
-      "name": "Finance connector daily histories retrieved Dec 19",
-      "observedAt": "2026-12-18",
+      "name": "Finance connector daily histories retrieved Dec 26",
+      "observedAt": "2026-12-24",
       "url": "https://finance.yahoo.com/",
       "quality": "Provider closes; adjustments not independently verified"
     },
@@ -41,19 +41,19 @@
     },
     "treasury": {
       "name": "US Treasury Daily Par Yield Curve (CMT)",
-      "observedAt": "2026-12-21",
+      "observedAt": "2026-12-24",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
       "quality": "official close"
     },
     "finance_daily": {
       "name": "Finance connector daily closes (DX-Y.NYB; GCUSD continuous gold futures; CLUSD continuous WTI futures; BTCUSD UTC daily)",
-      "observedAt": "2026-12-21",
+      "observedAt": "2026-12-24",
       "url": null,
       "quality": "provider close; continuous-contract roll basis unverified; differs from spot quotes"
     },
     "fred_hy": {
       "name": "FRED ICE BofA US High Yield OAS (BAMLH0A0HYM2)",
-      "observedAt": "2026-12-18",
+      "observedAt": "2026-12-23",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "quality": "official series; 1-session lag"
     }
@@ -62,29 +62,29 @@
     {
       "ticker": "VOO",
       "name": "S&P 500 proxy",
-      "w": 3.43,
-      "m": -0.09,
+      "w": 1.49,
+      "m": 3.02,
       "source": "finance"
     },
     {
       "ticker": "QQQ",
       "name": "Nasdaq 100 proxy",
-      "w": 5.83,
-      "m": 2.79,
+      "w": 0.43,
+      "m": 6.7,
       "source": "finance"
     },
     {
       "ticker": "IWM",
       "name": "Small caps",
-      "w": 1.35,
-      "m": -1.23,
+      "w": 0.47,
+      "m": 0.35,
       "source": "finance"
     },
     {
       "ticker": "DIA",
       "name": "Dow proxy",
-      "w": 1.05,
-      "m": -1.27,
+      "w": 1.86,
+      "m": 0.96,
       "source": "finance"
     }
   ],
@@ -92,98 +92,98 @@
     {
       "ticker": "XLY",
       "name": "非必需消費",
-      "w": 2.08,
-      "m": -1.28,
-      "rm": -0.9,
+      "w": 1.14,
+      "m": 1.1,
+      "rm": -1.88,
       "source": "finance"
     },
     {
       "ticker": "XLB",
       "name": "原材料",
-      "w": -1.81,
-      "m": -2.97,
-      "rm": -2.59,
+      "w": 1.57,
+      "m": -0.88,
+      "rm": -3.86,
       "source": "finance"
     },
     {
       "ticker": "XLI",
       "name": "工業",
-      "w": 1.5,
-      "m": 0.8,
-      "rm": 1.18,
+      "w": 2.22,
+      "m": 4.98,
+      "rm": 2.0,
       "source": "finance"
     },
     {
       "ticker": "XLE",
       "name": "能源",
-      "w": 2.09,
-      "m": -2.02,
-      "rm": -1.64,
+      "w": 3.38,
+      "m": 2.7,
+      "rm": -0.28,
       "source": "finance"
     },
     {
       "ticker": "XLP",
       "name": "必需消費",
-      "w": -0.16,
-      "m": -2.24,
-      "rm": -1.86,
+      "w": -0.15,
+      "m": -3.12,
+      "rm": -6.1,
       "source": "finance"
     },
     {
       "ticker": "XLF",
       "name": "金融",
-      "w": 1.1,
-      "m": -2.68,
-      "rm": -2.3,
+      "w": 2.17,
+      "m": -0.02,
+      "rm": -3.0,
       "source": "finance"
     },
     {
       "ticker": "XLK",
       "name": "科技",
-      "w": 7.82,
-      "m": 2.72,
-      "rm": 3.1,
+      "w": -0.42,
+      "m": 6.66,
+      "rm": 3.68,
       "source": "finance"
     },
     {
       "ticker": "XLV",
       "name": "醫療保健",
-      "w": -0.79,
-      "m": -1.73,
-      "rm": -1.35,
+      "w": 1.93,
+      "m": -1.75,
+      "rm": -4.73,
       "source": "finance"
     },
     {
       "ticker": "XLC",
       "name": "通訊服務",
-      "w": 2.71,
-      "m": 7.97,
-      "rm": 8.35,
+      "w": 3.54,
+      "m": 13.0,
+      "rm": 10.02,
       "source": "finance"
     },
     {
       "ticker": "XLRE",
       "name": "房地產",
-      "w": 1.68,
-      "m": 1.56,
-      "rm": 1.94,
+      "w": 1.96,
+      "m": 3.93,
+      "rm": 0.95,
       "source": "finance"
     },
     {
       "ticker": "XLU",
       "name": "公用事業",
-      "w": 2.77,
-      "m": -1.33,
-      "rm": -0.95,
+      "w": 1.68,
+      "m": 0.67,
+      "rm": -2.31,
       "source": "finance"
     }
   ],
   "themeBaseline": {
     "ticker": "SPY",
     "closes": [
-      730.2,
-      705.29,
-      727.39
+      718.78,
+      727.39,
+      740.23
     ],
     "source": "finance"
   },
@@ -192,72 +192,72 @@
       "ticker": "SMH",
       "name": "半導體 / AI hardware proxy",
       "closes": [
-        459.54,
-        427.03,
-        470.61
+        426.75,
+        470.61,
+        448.65
       ],
       "events": "業績反應、AI融資、建設政策",
-      "fit": "週升10.21%、月升2.41%，週月都跑贏SPY；12/17單日急彈後12/18美光業績後回吐，屬負gamma下急彈，唔當入場訊號。（相對SPY：週+7.08pp，月+2.79pp）",
+      "fit": "週-4.67%、月+5.13%（相對SPY：週-6.44pp，月+2.15pp）。SOX再跌、12/22晶片出口限制消息後SMH週跌；AI硬件仍係最弱主題之一，唔當入場訊號。",
       "source": "finance"
     },
     {
       "ticker": "XBI",
       "name": "生物科技",
       "closes": [
-        145.04,
-        156.33,
-        158.43
+        156.82,
+        158.43,
+        157.14
       ],
       "events": "臨床、監管、併購、融資",
-      "fit": "週升1.34%、月升9.23%，月度仍跑贏SPY；本週相對持平，未核實均線結構。（相對SPY：週-1.79pp，月+9.61pp）",
+      "fit": "週-0.81%、月+0.20%（相對SPY：週-2.58pp，月-2.78pp）。週月都跑輸SPY，息口5%以上對生科估值不利。",
       "source": "finance"
     },
     {
       "ticker": "GDX",
       "name": "金礦",
       "closes": [
-        74.82,
-        78.86,
-        77.07
+        71.37,
+        77.07,
+        77.72
       ],
       "events": "金價、實質利率、美元、礦商業績",
-      "fit": "週跌2.27%，金價本週回落；月升3.01%，避險敘事轉弱。（相對SPY：週-5.40pp，月+3.39pp）",
+      "fit": "週+0.84%、月+8.90%（相對SPY：週-0.93pp，月+5.92pp）。金價週跌但礦股週升，月度仍跑贏SPY；受實際利率與美元影響。",
       "source": "finance"
     },
     {
       "ticker": "XLE",
       "name": "能源",
       "closes": [
-        61.29,
-        58.82,
-        60.05
+        60.45,
+        60.05,
+        62.08
       ],
       "events": "油價、供應及地緣消息",
-      "fit": "週升2.09%，油價週內反彈；月跌2.02%仍落後SPY。（相對SPY：週-1.04pp，月-1.64pp）",
+      "fit": "週+3.38%、月+2.70%（相對SPY：週+1.61pp，月-0.28pp）。油價高位（WTI 81）加上中美休戰延長，能源週升領先；PCE偏熱下屬通脹對沖。",
       "source": "finance"
     },
     {
       "ticker": "XLB",
       "name": "原材料",
       "closes": [
-        50.46,
-        49.86,
-        48.96
+        50.17,
+        48.96,
+        49.73
       ],
       "events": "需求、商品、政策、業績",
-      "fit": "週跌1.81%、月跌2.97%，週月都落後SPY，相對弱。（相對SPY：週-4.94pp，月-2.59pp）",
+      "fit": "週+1.57%、月-0.88%（相對SPY：週-0.20pp，月-3.86pp）。週升但月度仍跑輸，受中美貿易消息影響大。",
       "source": "finance"
     },
     {
       "ticker": "CIBR",
       "name": "網絡安全",
       "closes": [
-        96.06,
-        106.08,
-        116.36
+        94.36,
+        116.36,
+        119.2
       ],
       "events": "IT開支、業績、重大安全事件",
-      "fit": "週升9.69%為主題最強；月升21.13%大幅跑贏，相對強勢但唔等於符合VCP。（相對SPY：週+6.56pp，月+21.51pp）",
+      "fit": "週+2.44%、月+26.32%（相對SPY：週+0.67pp，月+23.34pp）。月升逾26%係最強主題，但已大幅偏離短期均值，追高風險高。",
       "source": "finance"
     }
   ],
@@ -265,90 +265,101 @@
     "equalWeight": {
       "ticker": "RSP",
       "closes": [
-        215.43,
-        211.91,
-        215.04
+        213.96,
+        215.04,
+        217.85
       ],
       "source": "finance"
     },
     "above50DMA": null,
     "above200DMA": null,
     "momentumFactor": null,
-    "note": "Week Dec11–Dec18: 8/11 sectors positive; 1/11 beat VOO (XLK). RSP +1.48% vs SPY +3.13% (-1.65pp): cap-weighted, tech/comm-led rebound; equal-weight lagged → narrow breadth. Best XLK/XLU/XLC; worst XLP/XLV/XLB. Constituent %>50/200DMA not verified. No private watchlist or VCP success rate."
+    "note": "Week Dec18–Dec24 (4 sessions): 9/11 sectors positive; 8/11 beat VOO (XLB, XLI, XLE, XLF, XLV, XLC, XLRE, XLU). RSP +1.31% vs SPY +1.77% (-0.46pp): equal-weight still lagged but gap narrowed vs prior week (-1.65pp); 9/11 sectors up while XLK/SMH fell. Best XLC/XLE/XLI; worst XLY/XLP/XLK. Constituent %>50/200DMA not verified. No private watchlist or VCP success rate."
   },
   "crossAssets": [
     {
       "name": "US 2Y yield",
-      "value": 4.86,
+      "value": 4.85,
       "unit": "%",
-      "weekChange": 5,
-      "changeUnit": "bp 1D vs 2026-12-18 (daily refresh)",
-      "observedAt": "2026-12-21",
+      "weekChange": 4,
+      "changeUnit": "bp vs 2026-12-18",
+      "observedAt": "2026-12-24",
       "source": "treasury",
       "quality": "official CMT"
     },
     {
       "name": "US 10Y yield",
-      "value": 5.02,
+      "value": 5.04,
       "unit": "%",
-      "weekChange": 4,
-      "changeUnit": "bp 1D vs 2026-12-18 (daily refresh)",
-      "observedAt": "2026-12-21",
+      "weekChange": 6,
+      "changeUnit": "bp vs 2026-12-18",
+      "observedAt": "2026-12-24",
       "source": "treasury",
       "quality": "official CMT"
     },
     {
       "name": "US Dollar Index",
-      "value": 106.135,
+      "value": 106.06,
       "unit": "",
-      "weekChange": -0.15,
-      "changeUnit": "% 1D vs 2026-12-18 (daily refresh)",
-      "observedAt": "2026-12-21",
+      "weekChange": -0.22,
+      "changeUnit": "% vs 2026-12-18",
+      "observedAt": "2026-12-24",
       "source": "finance_daily",
-      "quality": "Provider revised Dec 18 to 106.29"
+      "quality": "official CMT"
     },
     {
       "name": "Gold (continuous futures)",
-      "value": 3634.7,
+      "value": 3646.7,
       "unit": "USD/oz",
-      "weekChange": -1.17,
-      "changeUnit": "% 1D vs 2026-12-18 (daily refresh)",
-      "observedAt": "2026-12-21",
-      "source": "finance_daily",
-      "quality": "Provider revised Dec 18 to 3677.9"
+      "weekChange": -0.85,
+      "changeUnit": "% vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "finance_daily"
     },
     {
       "name": "Oil (WTI continuous futures)",
-      "value": 81.81,
+      "value": 80.93,
       "unit": "USD/bbl",
-      "weekChange": 1.39,
-      "changeUnit": "% 1D vs 2026-12-18 (daily refresh)",
-      "observedAt": "2026-12-21",
-      "source": "finance_daily",
-      "quality": "Provider revised Dec 18 to 80.69"
+      "weekChange": 0.3,
+      "changeUnit": "% vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "finance_daily"
     },
     {
       "name": "Bitcoin",
-      "value": 45091.68,
+      "value": 49153.73,
       "unit": "USD (UTC daily close)",
-      "weekChange": -1.26,
-      "changeUnit": "% 1D vs 2026-12-18 (daily refresh)",
-      "observedAt": "2026-12-21",
-      "source": "finance_daily",
-      "quality": "Provider revised Dec 18 to 45667.97"
+      "weekChange": 7.63,
+      "changeUnit": "% vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "finance_daily"
     },
     {
       "name": "Credit spread (US HY OAS)",
-      "value": 365,
+      "value": 355,
       "unit": "bp",
-      "weekChange": -6,
-      "changeUnit": "bp vs 2026-12-17",
-      "observedAt": "2026-12-18",
+      "weekChange": -10,
+      "changeUnit": "bp vs 2026-12-18",
+      "observedAt": "2026-12-23",
       "source": "fred_hy",
-      "quality": "FRED BAMLH0A0HYM2; Dec 21 not yet published"
+      "quality": "FRED BAMLH0A0HYM2; Dec 24 not yet published"
     }
   ],
   "events": [
+    {
+      "title": "PCE偏熱但中美休戰延長，標普平安夜半日市創7,430",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-24 (publisher date)",
+      "source": "Yahoo Finance / Investing.com、Zacks（替代來源；華爾街見聞未取得）",
+      "url": "https://ca.finance.yahoo.com/news/u-stock-futures-steady-wall-014356256.html",
+      "event": "12/23：11月核心PCE按年3.4%（預期3.3%，2023年11月以來最高）、整體3.8%；Q3 GDP第三次估算4.3%；Bessent宣布中美貿易休戰延長6個月至2027-07-10。標普12/23 +0.79%（SPY），12/24半日市再升，收7,430.93。",
+      "hypothesis": "通脹偏熱強化聯儲局繼續加息預期，但貿易休戰＋正gamma（SquawkFlow +$20.16B）壓低波動；長息>5%係主要逆風。",
+      "initial": "Dec23 SPY 728.70→734.44 +0.79%，10Y 5.03%、VIX 15.68。",
+      "follow1": 0.79,
+      "follow5": null,
+      "followStatus": "+1: SPY Dec23 734.44→Dec24 740.23 +0.79%；+5 pending (Dec 31)。",
+      "invalidation": "SPX收市跌穿SquawkFlow flip 7,331及10Y續升至5.10%以上。"
+    },
     {
       "title": "Anthropic納指100首日跌4%，美股仍四連升；10年期收益率破5%",
       "eventDate": "2026-12-21",
@@ -358,9 +369,9 @@
       "event": "標普+0.66%報7,349.16（四連升）、納指+0.52%、羅素+0.32%；Anthropic納入納指100首日-4.24%；10年期國債5.02%（財政部CMT）；SOX -0.67%。",
       "hypothesis": "聖誕短週低成交下正gamma壓波動、指數續靠近7,400 call wall；長息升穿5%係估值逆風，12/23 PCE決定方向。",
       "initial": "Dec21 SPY +0.56%、VIX 17.00、SPX收於SquawkFlow flip 7,305之上。",
-      "follow1": null,
+      "follow1": -0.38,
       "follow5": null,
-      "followStatus": "pending (+1 = Dec 22, +5 = Dec 29)",
+      "followStatus": "+1: SPY Dec21 731.48→Dec22 728.70 -0.38%；+5 pending (Dec 29)。",
       "invalidation": "10年期收益率續升而SPX收市跌穿7,305 flip及7,301.33（12/18收市）。"
     },
     {
@@ -387,8 +398,8 @@
       "hypothesis": "負gamma下空倉回補＋12/18月度期權到期前的反彈；未見基本面催化確認，屬技術性反彈假設。",
       "initial": "Dec17 SPY +3.30%、SOX +8.65%、VIX -14%。",
       "follow1": 1.15,
-      "follow5": null,
-      "followStatus": "+1: SPY Dec17 719.14→Dec18 727.39 +1.15%；+5 pending (Dec 24)。",
+      "follow5": 2.93,
+      "followStatus": "+1: SPY Dec17 719.14→Dec18 727.39 +1.15%；+5: Dec17→Dec24 740.23 +2.93%（complete；未觸及失效位）。",
       "invalidation": "SPX 回落至 6,974（12/16 收市）以下。"
     },
     {
@@ -576,7 +587,7 @@
   ],
   "refresh": {
     "mode": "manual evidence-based data refresh only; no code, schedule or scoring policy change",
-    "lastAttempt": "2026-12-22 daily (Dec 21 close). Weekly sections unchanged from 2026-12-19 (week Dec 11–18).",
+    "lastAttempt": "2026-12-26 daily (Dec 24 half-day close) + full weekly (week Dec 18–24, 1M base Nov 24). Dec 23–25 daily runs did not execute.",
     "errors": [
       "CTA percentile/AUM/vol-target and constituent breadth remain unverified.",
       "Hedge fund latest leverage is a November MTD report, not a verified Nov20-versus-Nov13 weekly pair.",

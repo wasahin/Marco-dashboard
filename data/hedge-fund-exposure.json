@@ -1,48 +1,53 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-19",
+  "reviewedAt": "2026-12-26",
   "provider": "Goldman Sachs (GS) prime brokerage weekly note, as relayed by TheStreet Pro and Tickmill",
-  "scope": "US fundamental long/short cohort (raw exposure). Series switched from prior 'fundamental L/S, geography unverified' (206.3/42.3) — not spliced.",
-  "observedAt": "Week through Thu 2026-12-10 (GS PB). Week through Dec 17 not located.",
-  "previousObservedAt": "Week Nov 27–Dec 3 (GS PB via Tickmill)",
+  "scope": "US fundamental long/short cohort (raw exposure). Same series as 2026-12-19 update (not spliced with old 206.3/42.3 series).",
+  "observedAt": "Week through Thu 2026-12-17 (GS PB, COB Dec 17). Week through Dec 23/24 for this cohort not located.",
+  "previousObservedAt": "Week through Thu 2026-12-10 (GS PB)",
   "unit": "% of NAV; reported exposure convention",
   "gross": {
-    "value": 199.1,
-    "previous": 203.0,
-    "weeklyChangePP": -3.9,
-    "previousQuality": "Previous 203.0 independently reported (Tickmill, US Fundamental L/S week to Dec 3) and consistent with TheStreet's -3.9pt change. 4th straight weekly decline; 1-yr low (0th pctile)."
+    "value": 200.6,
+    "previous": 199.1,
+    "weeklyChangePP": 1.5,
+    "previousQuality": "Previous 199.1 = stored reported value (week to Dec 10); consistent with GS reported +1.5pt. First rise in 5 weeks; 3rd pctile 1-yr."
   },
   "net": {
-    "value": 47.5,
-    "previous": 49.7,
-    "weeklyChangePP": -2.2,
-    "previousQuality": "Previous 49.7 independently reported (Tickmill) and consistent with -2.2pt change. 18th pctile 1-yr."
+    "value": 47.6,
+    "previous": 47.5,
+    "weeklyChangePP": 0.1,
+    "previousQuality": "Previous 47.5 = stored reported value; GS says 'relatively unchanged'; +0.1 is arithmetic from the two reported levels. 22nd pctile 1-yr."
   },
-  "quality": "Secondary relays of non-public GS note; cutoff Thursday Dec 10, not Friday Dec 18 close. Latest week (to Dec 17) unavailable → current values STALE by one week.",
+  "quality": "Secondary relays (TheStreet Pro, GS Tolar rundown copy) of non-public GS note; cutoff COB Dec 17, not Dec 24. One week lag.",
   "conflict": {
     "alternateNet": null,
     "alternatePreviousDerived": null,
     "differencePP": null,
-    "explanation": "Unhidea relays same 199.1 gross. Trifecta reported 205% (Nov 19) for GS fundamental L/S vs 206.3 (Market Ear Nov 18) in old series — unresolved, not averaged. BofA Dec FMS says L/S net exposure lowest since Feb 2009 — survey-based, not comparable."
+    "explanation": "Global/overall prime book figures differ in scope and are NOT mixed: Bitget relay says overall gross +1.9pp to 309.8% and net 71.1% (1-yr low) around Dec 23; NataPulse/Wallstreetcn relay of GS year-end letter cites gross 314% (96th pctile of 5-yr) — 309.8 vs 314 unresolved, not averaged. TheStreet says 'hedge fund leverage bottom decile' (beta-adjusted US). Old Trifecta 205 vs Market Ear 206.3 conflict remains archived."
   },
   "sources": [
+    {
+      "name": "TheStreet Pro: The Week Ahead – Buyers Are Lining Up for Santa's Window (GS prime book, week to Dec 17)",
+      "publishedAt": "2026-12-20",
+      "url": "https://pro.thestreet.com/market-commentary/the-week-ahead-can-a-virtuous-circle-save-december"
+    },
+    {
+      "name": "GS Tolar US Equities Weekly Rundown (Prime Data Update) 18 Dec 2026 (copy)",
+      "publishedAt": "2026-12-18",
+      "url": "https://dailyreport-ht.top/api/pdf?source=F:%5Cshare%5Clocal-rag%5Cextracted_text%5C2026%5C1219%5CGS_US%20Equities%20Weekly%20Rundown%20(Prime%20Data%20Update)_20261218.pdf.md"
+    },
+    {
+      "name": "Bitget relay: overall GS prime book gross 309.8% / net 71.1% (context only)",
+      "publishedAt": "2026-12-24",
+      "url": "https://www.bitget.com/news/detail/12560606272409"
+    },
     {
       "name": "TheStreet Pro: The Week Ahead (GS prime book, week to Dec 10)",
       "publishedAt": "2026-12-13",
       "url": "https://pro.thestreet.com/market-commentary/the-week-ahead-can-micron-oracle-ppi-and-triple-witching-unlock-seasonality"
-    },
-    {
-      "name": "Tickmill: GS PB briefing week Nov 27–Dec 3",
-      "publishedAt": "2026-12-08",
-      "url": "https://www.tickmill.com/blog/institutional-insights-goldman-sachs-positioning-key-levels-update-81226"
-    },
-    {
-      "name": "HedgeCo: gross leverage one-year low",
-      "publishedAt": "2026-12-15",
-      "url": "https://hedgeco.net/news/12/2026/hedge-funds-cut-gross-leverage-to-a-one-year-low-and-sell-tech-in-every-region-goldman-prime-data-shows.html"
     }
   ],
-  "comment": "美國基本面多空：總槓桿199.1%（-3.9pp，一年低位，連跌4週）、淨槓桿47.5%（-2.2pp）；截至12/10。Beta調整淨槓桿58.4%（1年第6百分位）。之後12/16–18急彈時倉位偏輕，符合空倉回補推動；但12/17週數據未見，唔證明已重新加倉。",
+  "comment": "美國基本面多空：總槓桿200.6%（+1.5pp，5週來首升，一年第3百分位）、淨槓桿47.6%（+0.1pp，第22百分位）；截至12/17。12/17急彈週hedge fund係4個月最大淨買家，但倉位仍輕。整體prime book淨槓桿71.1%跌至一年低（範圍不同，不混合）。",
   "context": {
     "globalPrimeBookNet": {
       "value": 73.4,
@@ -69,10 +74,9 @@
       "quality": "Derived month-start levels from reported MTD changes; not independently observed and not previous-week values."
     },
     "priorStoredObservation": {
-      "observedAt": "2026-11-19",
-      "gross": 206.3,
-      "net": 42.3,
-      "quality": "Old series (fundamental L/S, geography unverified). Retained as archive; not compared to new US series."
+      "gross": 199.1,
+      "net": 47.5,
+      "observedAt": "week through 2026-12-10"
     },
     "chart": "Undated user chart is not digitized or spliced into this series.",
     "overallPrimeBookGross": {
@@ -88,6 +92,14 @@
       "net": 45.0,
       "scope": "Global fundamental L/S — not mixed with US series",
       "source": "https://www.tickmill.com/blog/institutional-insights-goldman-sachs-positioning-key-levels-update-81226"
+    },
+    "overallPrimeBook": {
+      "gross": 309.8,
+      "grossChangePP": 1.9,
+      "net": 71.1,
+      "observedAt": "around 2026-12-23 (exact cutoff unverified)",
+      "scope": "Overall GS prime book, NOT US fundamental L/S",
+      "sourceUrl": "https://www.bitget.com/news/detail/12560606272409"
     }
   },
   "scoring": "Informational only. No new thresholds or risk-score contribution. Weekly unavailable is not zero; current values are latest reported, not verified Friday-close observations."

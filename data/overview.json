@@ -1,1 +1,598 @@
-{"schemaVersion":1,"preparedAt":"2026-12-16","priceAsOf":"2026-12-15","period":{"weekStart":"2026-12-08","monthStart":"2026-11-13","end":"2026-12-15"},"priceBasis":"Provider daily close, not verified total return. 1W Dec8-Dec15 (5 sessions); 1M Nov13-Dec15. pp=arithmetic return difference. Sector weekly benchmark VOO; theme/monthly benchmark SPY (SPX proxy). SPY/VOO weekly returns differ by 0.01pp.","sources":{"finance":{"name":"Finance connector daily histories retrieved Dec 16","observedAt":"2026-12-15","url":"https://finance.yahoo.com/","quality":"Provider closes; adjustments not independently verified"},"yields":{"name":"investingLive US close wrap, late-session yields","observedAt":"2026-12-15","url":"https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/","quality":"Secondary late-session quotes; other outlets show 10Y 4.83%-4.87% and 2Y 4.68%-4.73% around the close; not Treasury official par yields"},"gold":{"name":"Yahoo Finance spot gold, 16:00 ET","observedAt":"2026-12-15","url":"https://au.finance.yahoo.com/news/gold-price-today-december-15-110831365.html","quality":"Secondary spot quote; futures and other timestamps differ"},"fed":{"name":"Rio Times briefing citing Fed statement","observedAt":"2026-12-15","url":"https://www.riotimesonline.com/global-economy-briefing-december-15-2026/","quality":"Secondary summary of the Dec 9 statement; Fed original not read"},"wallstreetcn":{"name":"WallStreetCN Nov21 retrospective","observedAt":"2026-11-20","url":"https://wallstreetcn.com/articles/3786423","quality":"Narrative source for the Nov events; use price history rather than headline for returns"},"bofa":{"name":"Investing.com via Yahoo, BofA Nov20 report","observedAt":"2026-11-18","url":"https://finance.yahoo.com/markets/stocks/articles/2-questions-decide-risk-assets-135611700.html","quality":"Historical event source; weekly flows end Nov18; FMS survey Nov6-12"}},"benchmarks":[{"ticker":"VOO","name":"S&P 500 proxy","w":-4.93,"m":-8.71,"source":"finance"},{"ticker":"QQQ","name":"Nasdaq 100 proxy","w":-3.57,"m":-7.85,"source":"finance"},{"ticker":"IWM","name":"Small caps","w":-5.15,"m":-7.56,"source":"finance"},{"ticker":"DIA","name":"Dow proxy","w":-5.90,"m":-8.71,"source":"finance"}],"sectors":[{"ticker":"XLY","name":"非必需消費","w":-3.01,"m":-5.27,"rm":3.45,"source":"finance"},{"ticker":"XLB","name":"原材料","w":-6.12,"m":-8.10,"rm":0.62,"source":"finance"},{"ticker":"XLI","name":"工業","w":-4.55,"m":-5.68,"rm":3.04,"source":"finance"},{"ticker":"XLE","name":"能源","w":-9.10,"m":-12.32,"rm":-3.60,"source":"finance"},{"ticker":"XLP","name":"必需消費","w":-4.44,"m":-4.82,"rm":3.90,"source":"finance"},{"ticker":"XLF","name":"金融","w":-6.32,"m":-10.00,"rm":-1.28,"source":"finance"},{"ticker":"XLK","name":"科技","w":-4.73,"m":-10.74,"rm":-2.02,"source":"finance"},{"ticker":"XLV","name":"醫療保健","w":-4.98,"m":-6.86,"rm":1.86,"source":"finance"},{"ticker":"XLC","name":"通訊服務","w":-3.36,"m":-0.63,"rm":8.09,"source":"finance"},{"ticker":"XLRE","name":"房地產","w":-1.27,"m":-1.94,"rm":6.78,"source":"finance"},{"ticker":"XLU","name":"公用事業","w":-4.19,"m":-4.88,"rm":3.84,"source":"finance"}],"themeBaseline":{"ticker":"SPY","closes":[754.37,724.36,688.57],"source":"finance"},"themes":[{"ticker":"SMH","name":"半導體 / AI hardware proxy","closes":[486.75,422.91,409.58],"events":"業績反應、AI融資、建設政策","fit":"週跌3.15%、月跌15.85%；週相對SPY領先1.79pp，但月度落後7.13pp；等結構修復，唔將超賣當入場。","source":"finance"},{"ticker":"XBI","name":"生物科技","closes":[150.55,157.57,155.01],"events":"臨床、監管、併購、融資","fit":"週跌1.62%、月漲2.96%；週月均跑贏SPY，但未驗證均線及基底。","source":"finance"},{"ticker":"GDX","name":"金礦","closes":[81.64,81.49,76.47],"events":"金價、實質利率、美元、礦商業績","fit":"週跌6.16%、月跌6.33%；週落後1.22pp、月度相對領先2.39pp；未見新領導。","source":"finance"},{"ticker":"XLE","name":"能源","closes":[64.96,62.66,56.96],"events":"油價、供應及地緣消息","fit":"週跌9.10%、月跌12.32%，週月均落後SPY，係本週最弱板塊。","source":"finance"},{"ticker":"XLB","name":"原材料","closes":[52.23,51.13,48.00],"events":"需求、商品、政策、業績","fit":"週跌6.12%，落後SPY 1.18pp；月度只略勝0.62pp，未符合領導。","source":"finance"},{"ticker":"CIBR","name":"網絡安全","closes":[95.04,112.54,106.77],"events":"IT開支、業績、重大安全事件","fit":"週跌5.13%（落後SPY 0.19pp）、月漲12.34%（領先21.06pp）；均線及伸延未驗證，Entry保持未確認。","source":"finance"}],"marketHealth":{"equalWeight":{"ticker":"RSP","closes":[221.16,217.78,207.44],"source":"finance"},"above50DMA":null,"above200DMA":null,"momentumFactor":null,"note":"0/11 sectors positive; 7/11 beat VOO, illustrating relative resilience inside a broad decline. RSP week -4.75%, SPY -4.94%; RSP relative +0.19pp. Best means least negative: XLRE/XLY/XLC. Worst XLE/XLF/XLB. No private watchlist or invented VCP success rate."},"crossAssets":[{"name":"US 2Y yield (late session)","value":4.683,"unit":"%","weekChange":null,"observedAt":"2026-12-15 late session","source":"yields"},{"name":"US 10Y yield (late session)","value":4.837,"unit":"%","weekChange":null,"observedAt":"2026-12-15 late session","source":"yields"},{"name":"US Dollar Index","value":null,"unit":"","weekChange":null,"reason":"No verified Dec 15 close on one index basis; ICE DXY (~105.9) and WSJ Dollar Index (~100.9) are different series"},{"name":"Spot Gold (16:00 ET)","value":3703.7,"unit":"USD/oz","weekChange":null,"observedAt":"2026-12-15 16:00 ET","source":"gold"},{"name":"Oil","value":null,"unit":"USD/bbl","reason":"No common settlement basis verified for Dec 15"},{"name":"Bitcoin","value":null,"unit":"USD","reason":"No verified fixed-UTC cutoff; no spot quote substituted"},{"name":"Credit spread","value":null,"unit":"bp","reason":"No verified same-cutoff broad credit-spread observation"}],"events":[{"title":"AI業績利好未能止跌：事後回顧","eventDate":"2026-11-18","publishedAt":"2026-11-21 retrospective","source":"WallStreetCN / provider daily closes","url":"https://wallstreetcn.com/articles/3786423","event":"華爾街見聞回顧指NVIDIA (NVDA) 業績與指引超預期仍未扭轉AI賣壓，市場焦點轉向融資及資本回報。唔將來源敘事當已證實單一因果。","hypothesis":"若利好無法帶來相對強勢，AI硬件趨勢修復可能需更長時間。","initial":"Nov18 SPY -0.31%、SMH -0.12%（provider close-to-close）；選Nov18作業績後完整交易日，並非消息公布瞬間反應。","follow1":-1.96,"follow5":-1.85,"followStatus":"SPY Nov18 730.20 → Nov19 715.87: -1.9625%; +5 sessions Nov25 716.70: -1.85%. Event-day and follow-up measures explicitly distinct.","invalidation":"SMH重新收復業績後交易日高位並出現持續相對SPY改善；高位未核實，未宣稱觸發。"},{"title":"期權到期日：負gamma模型與急跌","eventDate":"2026-11-20","publishedAt":"2026-11-20 08:15 ET snapshot","source":"SquawkFlow / provider closes","url":"https://squawkflow.com/gex","event":"SquawkFlow盤前以Nov19已結算OI計算SPX GEX -$113.29B/1% move；唔係到期後收市倉位。","hypothesis":"在模型dealer-side假設成立時，負gamma可能放大波動；到期後須重新評估，不能直接沿用到下週。","initial":"Nov20 SPY -3.64%、VIX收35.89、SOX跌10.73%；同時出現不證明gamma單獨造成跌市。","follow1":4.71,"follow5":6.25,"followStatus":"SPY Nov20 689.81 → Nov23 722.29: +4.71%; Nov30 732.92: +6.25%. SPY Dec15 688.57 已回到Nov20收市水平以下。","invalidation":"新一期同口徑OI模型轉正、波動回落且價格穩定會弱化放大假設；Dec16盤前模型仍為-$98.29B（Dec15 OI），未轉正。"},{"title":"調查低現金與價格恐慌並存","eventDate":"2026-11-20","publishedAt":"2026-11-20 report","source":"BofA via Investing.com / Yahoo","url":"https://finance.yahoo.com/markets/stocks/articles/2-questions-decide-risk-assets-135611700.html","event":"BofA週報Bull & Bear 7.1；11月FMS現金3.6%。截至Nov18股票基金流入$66.6B，唔等於所有投資者都已去槓桿。","hypothesis":"情緒恐慌與機構低現金可以並存；單靠恐慌指標未足確認持倉已完全出清。","initial":"Nov20 SPY -3.64%；FMS觀察期Nov6-12與基金流量截至Nov18，不能歸因為當日交易。","follow1":4.71,"follow5":6.25,"followStatus":"SPY Nov20 689.81 → Nov23 722.29: +4.71%; Nov30 732.92: +6.25%. 12月FMS現金回落至3.5%（Dec4-10），非回升，削弱而非強化「現金回升」失效條件。","invalidation":"更新FMS現金回升、相同樣本槓桿下降兼市場廣度穩定，會削弱低現金脆弱性假設；12月FMS現金3.5%，條件未達成。"},{"title":"Fed加息25bp並暗示續緊","eventDate":"2026-12-09","publishedAt":"2026-12-15 briefing","source":"Rio Times / provider daily closes","url":"https://www.riotimesonline.com/global-economy-briefing-december-15-2026/","event":"Rio Times引述Fed聲明：12/9將目標區間加息25bp至4.00%-4.25%，12-0通過；市場價格約83%-85%機率1月再加息。唔將單一來源敘事當已證實單一因果。","hypothesis":"持續緊縮預期推高美元及收益率，可能壓抑高估值成長股同高槓桿持倉。","initial":"Dec9 SPY +0.05%（724.36→724.75）；公布後完整交易日Dec10 SPY -2.93%（→703.50），VIX收26.23。","follow1":-2.93,"follow5":null,"followStatus":"Dec9 724.75 → Dec10 703.50: -2.9326%; only 4 sessions after Dec9 (Dec10, 11, 14, 15) complete; SPY Dec15 688.57 = -4.99% vs Dec9.","invalidation":"1月加息預期明顯回落、2年期收益率下行並出現SPY持續收復Dec9收市價；未達成。"},{"title":"PPI偏強、AI疑慮：標普收市見4月以來低位","eventDate":"2026-12-15","publishedAt":"2026-12-15 close","source":"TheStreet / provider daily closes","url":"https://pro.thestreet.com/market-commentary/stocks-reverse-again-with-the-sp-500-closing-the-lowest-since-april","event":"11月核心PPI按月+0.4%，高於預期0.2%；SPX收6,893.46（-1.30%），報道稱為4月以來最低收市。","hypothesis":"通脹黏性加強加息預期，同時AI相關擔憂拖累科技，賣壓可能延續至1月FOMC前。","initial":"Dec15 SPY -1.27%（697.43→688.57）；SMH -1.28%（414.88→409.58）；VIX收25.40。","follow1":null,"follow5":null,"followStatus":"Pending: next completed US session after Dec15 not yet available.","invalidation":"SPY收復Dec14收市697.43並伴隨VIX回落；未達成。"}],"refresh":{"mode":"manual evidence-based data refresh; no code or scoring-policy change in this module","lastAttempt":"2026-12-16","errors":["CTA percentile, vol-target and constituent breadth remain unverified.","Dollar index, oil, Bitcoin and credit spread have no verified Dec15 same-basis close; shown unavailable.","10Y/2Y yields are secondary late-session quotes; outlets differ by up to about 4bp.","Legacy regime score formulas not fully verified; colour is provisional."]}}
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-12-26",
+  "priceAsOf": "2026-12-24",
+  "period": {
+    "weekStart": "2026-12-18",
+    "monthStart": "2026-11-24",
+    "end": "2026-12-24"
+  },
+  "priceBasis": "Provider daily close, not verified total return. 1W = 2026-12-18 close → 2026-12-24 close (holiday-shortened 4-session week Dec 21–24; Dec 24 half-day, Dec 25 closed). 1M base 2026-11-24 close. pp=arithmetic difference. Sector weekly benchmark VOO; theme/monthly benchmark SPY. SPY/VOO weekly returns differ by 0.28pp (1.77 vs 1.49); cause unverified, not corrected.",
+  "sources": {
+    "finance": {
+      "name": "Finance connector daily histories retrieved Dec 26",
+      "observedAt": "2026-12-24",
+      "url": "https://finance.yahoo.com/",
+      "quality": "Provider closes; adjustments not independently verified"
+    },
+    "barrons": {
+      "name": "Barrons market table, 16:39 ET quote snapshot",
+      "observedAt": "2026-11-20",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-112026/card/the-selloff-is-gaining-speed-K5Yx2hhLqXCrX301TKPc?siteid=yhoof2&eafs_enabled=false",
+      "quality": "Timestamped quote, not Treasury official par yield or contract settlement"
+    },
+    "gold": {
+      "name": "FinanceFeeds citing Kitco 17:00 ET spot",
+      "observedAt": "2026-11-20",
+      "url": "https://financefeeds.com/gold-price-today-3538-saturday-week-ahead-after-9-percent-weekly-drop-bull-3700-bear-3420/",
+      "quality": "Secondary spot quote; differs from futures and other timestamps"
+    },
+    "wallstreetcn": {
+      "name": "WallStreetCN Nov21 retrospective",
+      "observedAt": "2026-11-20",
+      "url": "https://wallstreetcn.com/articles/3786423",
+      "quality": "Narrative source; its >9% SPX weekly claim conflicts with close-derived -8.6%, so use price history rather than headline for returns"
+    },
+    "bofa": {
+      "name": "Investing.com via Yahoo, BofA Nov20 report",
+      "observedAt": "2026-11-18",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/2-questions-decide-risk-assets-135611700.html",
+      "quality": "Weekly flows end Nov18; FMS survey Nov6-12; not synchronous price observations"
+    },
+    "treasury": {
+      "name": "US Treasury Daily Par Yield Curve (CMT)",
+      "observedAt": "2026-12-24",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "quality": "official close"
+    },
+    "finance_daily": {
+      "name": "Finance connector daily closes (DX-Y.NYB; GCUSD continuous gold futures; CLUSD continuous WTI futures; BTCUSD UTC daily)",
+      "observedAt": "2026-12-24",
+      "url": null,
+      "quality": "provider close; continuous-contract roll basis unverified; differs from spot quotes"
+    },
+    "fred_hy": {
+      "name": "FRED ICE BofA US High Yield OAS (BAMLH0A0HYM2)",
+      "observedAt": "2026-12-23",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "quality": "official series; 1-session lag"
+    }
+  },
+  "benchmarks": [
+    {
+      "ticker": "VOO",
+      "name": "S&P 500 proxy",
+      "w": 1.49,
+      "m": 3.02,
+      "source": "finance"
+    },
+    {
+      "ticker": "QQQ",
+      "name": "Nasdaq 100 proxy",
+      "w": 0.43,
+      "m": 6.7,
+      "source": "finance"
+    },
+    {
+      "ticker": "IWM",
+      "name": "Small caps",
+      "w": 0.47,
+      "m": 0.35,
+      "source": "finance"
+    },
+    {
+      "ticker": "DIA",
+      "name": "Dow proxy",
+      "w": 1.86,
+      "m": 0.96,
+      "source": "finance"
+    }
+  ],
+  "sectors": [
+    {
+      "ticker": "XLY",
+      "name": "非必需消費",
+      "w": 1.14,
+      "m": 1.1,
+      "rm": -1.88,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLB",
+      "name": "原材料",
+      "w": 1.57,
+      "m": -0.88,
+      "rm": -3.86,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLI",
+      "name": "工業",
+      "w": 2.22,
+      "m": 4.98,
+      "rm": 2.0,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLE",
+      "name": "能源",
+      "w": 3.38,
+      "m": 2.7,
+      "rm": -0.28,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLP",
+      "name": "必需消費",
+      "w": -0.15,
+      "m": -3.12,
+      "rm": -6.1,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLF",
+      "name": "金融",
+      "w": 2.17,
+      "m": -0.02,
+      "rm": -3.0,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLK",
+      "name": "科技",
+      "w": -0.42,
+      "m": 6.66,
+      "rm": 3.68,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLV",
+      "name": "醫療保健",
+      "w": 1.93,
+      "m": -1.75,
+      "rm": -4.73,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLC",
+      "name": "通訊服務",
+      "w": 3.54,
+      "m": 13.0,
+      "rm": 10.02,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLRE",
+      "name": "房地產",
+      "w": 1.96,
+      "m": 3.93,
+      "rm": 0.95,
+      "source": "finance"
+    },
+    {
+      "ticker": "XLU",
+      "name": "公用事業",
+      "w": 1.68,
+      "m": 0.67,
+      "rm": -2.31,
+      "source": "finance"
+    }
+  ],
+  "themeBaseline": {
+    "ticker": "SPY",
+    "closes": [
+      718.78,
+      727.39,
+      740.23
+    ],
+    "source": "finance"
+  },
+  "themes": [
+    {
+      "ticker": "SMH",
+      "name": "半導體 / AI hardware proxy",
+      "closes": [
+        426.75,
+        470.61,
+        448.65
+      ],
+      "events": "業績反應、AI融資、建設政策",
+      "fit": "週-4.67%、月+5.13%（相對SPY：週-6.44pp，月+2.15pp）。SOX再跌、12/22晶片出口限制消息後SMH週跌；AI硬件仍係最弱主題之一，唔當入場訊號。",
+      "source": "finance"
+    },
+    {
+      "ticker": "XBI",
+      "name": "生物科技",
+      "closes": [
+        156.82,
+        158.43,
+        157.14
+      ],
+      "events": "臨床、監管、併購、融資",
+      "fit": "週-0.81%、月+0.20%（相對SPY：週-2.58pp，月-2.78pp）。週月都跑輸SPY，息口5%以上對生科估值不利。",
+      "source": "finance"
+    },
+    {
+      "ticker": "GDX",
+      "name": "金礦",
+      "closes": [
+        71.37,
+        77.07,
+        77.72
+      ],
+      "events": "金價、實質利率、美元、礦商業績",
+      "fit": "週+0.84%、月+8.90%（相對SPY：週-0.93pp，月+5.92pp）。金價週跌但礦股週升，月度仍跑贏SPY；受實際利率與美元影響。",
+      "source": "finance"
+    },
+    {
+      "ticker": "XLE",
+      "name": "能源",
+      "closes": [
+        60.45,
+        60.05,
+        62.08
+      ],
+      "events": "油價、供應及地緣消息",
+      "fit": "週+3.38%、月+2.70%（相對SPY：週+1.61pp，月-0.28pp）。油價高位（WTI 81）加上中美休戰延長，能源週升領先；PCE偏熱下屬通脹對沖。",
+      "source": "finance"
+    },
+    {
+      "ticker": "XLB",
+      "name": "原材料",
+      "closes": [
+        50.17,
+        48.96,
+        49.73
+      ],
+      "events": "需求、商品、政策、業績",
+      "fit": "週+1.57%、月-0.88%（相對SPY：週-0.20pp，月-3.86pp）。週升但月度仍跑輸，受中美貿易消息影響大。",
+      "source": "finance"
+    },
+    {
+      "ticker": "CIBR",
+      "name": "網絡安全",
+      "closes": [
+        94.36,
+        116.36,
+        119.2
+      ],
+      "events": "IT開支、業績、重大安全事件",
+      "fit": "週+2.44%、月+26.32%（相對SPY：週+0.67pp，月+23.34pp）。月升逾26%係最強主題，但已大幅偏離短期均值，追高風險高。",
+      "source": "finance"
+    }
+  ],
+  "marketHealth": {
+    "equalWeight": {
+      "ticker": "RSP",
+      "closes": [
+        213.96,
+        215.04,
+        217.85
+      ],
+      "source": "finance"
+    },
+    "above50DMA": null,
+    "above200DMA": null,
+    "momentumFactor": null,
+    "note": "Week Dec18–Dec24 (4 sessions): 9/11 sectors positive; 8/11 beat VOO (XLB, XLI, XLE, XLF, XLV, XLC, XLRE, XLU). RSP +1.31% vs SPY +1.77% (-0.46pp): equal-weight still lagged but gap narrowed vs prior week (-1.65pp); 9/11 sectors up while XLK/SMH fell. Best XLC/XLE/XLI; worst XLY/XLP/XLK. Constituent %>50/200DMA not verified. No private watchlist or VCP success rate."
+  },
+  "crossAssets": [
+    {
+      "name": "US 2Y yield",
+      "value": 4.85,
+      "unit": "%",
+      "weekChange": 4,
+      "changeUnit": "bp vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "treasury",
+      "quality": "official CMT"
+    },
+    {
+      "name": "US 10Y yield",
+      "value": 5.04,
+      "unit": "%",
+      "weekChange": 6,
+      "changeUnit": "bp vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "treasury",
+      "quality": "official CMT"
+    },
+    {
+      "name": "US Dollar Index",
+      "value": 106.06,
+      "unit": "",
+      "weekChange": -0.22,
+      "changeUnit": "% vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "finance_daily",
+      "quality": "official CMT"
+    },
+    {
+      "name": "Gold (continuous futures)",
+      "value": 3646.7,
+      "unit": "USD/oz",
+      "weekChange": -0.85,
+      "changeUnit": "% vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "finance_daily"
+    },
+    {
+      "name": "Oil (WTI continuous futures)",
+      "value": 80.93,
+      "unit": "USD/bbl",
+      "weekChange": 0.3,
+      "changeUnit": "% vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "finance_daily"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 49153.73,
+      "unit": "USD (UTC daily close)",
+      "weekChange": 7.63,
+      "changeUnit": "% vs 2026-12-18",
+      "observedAt": "2026-12-24",
+      "source": "finance_daily"
+    },
+    {
+      "name": "Credit spread (US HY OAS)",
+      "value": 355,
+      "unit": "bp",
+      "weekChange": -10,
+      "changeUnit": "bp vs 2026-12-18",
+      "observedAt": "2026-12-23",
+      "source": "fred_hy",
+      "quality": "FRED BAMLH0A0HYM2; Dec 24 not yet published"
+    }
+  ],
+  "events": [
+    {
+      "title": "PCE偏熱但中美休戰延長，標普平安夜半日市創7,430",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-24 (publisher date)",
+      "source": "Yahoo Finance / Investing.com、Zacks（替代來源；華爾街見聞未取得）",
+      "url": "https://ca.finance.yahoo.com/news/u-stock-futures-steady-wall-014356256.html",
+      "event": "12/23：11月核心PCE按年3.4%（預期3.3%，2023年11月以來最高）、整體3.8%；Q3 GDP第三次估算4.3%；Bessent宣布中美貿易休戰延長6個月至2027-07-10。標普12/23 +0.79%（SPY），12/24半日市再升，收7,430.93。",
+      "hypothesis": "通脹偏熱強化聯儲局繼續加息預期，但貿易休戰＋正gamma（SquawkFlow +$20.16B）壓低波動；長息>5%係主要逆風。",
+      "initial": "Dec23 SPY 728.70→734.44 +0.79%，10Y 5.03%、VIX 15.68。",
+      "follow1": 0.79,
+      "follow5": null,
+      "followStatus": "+1: SPY Dec23 734.44→Dec24 740.23 +0.79%；+5 pending (Dec 31)。",
+      "invalidation": "SPX收市跌穿SquawkFlow flip 7,331及10Y續升至5.10%以上。"
+    },
+    {
+      "title": "Anthropic納指100首日跌4%，美股仍四連升；10年期收益率破5%",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21 (publisher date)",
+      "source": "The Closing Print / AP（替代來源；華爾街見聞未取得）",
+      "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-21/",
+      "event": "標普+0.66%報7,349.16（四連升）、納指+0.52%、羅素+0.32%；Anthropic納入納指100首日-4.24%；10年期國債5.02%（財政部CMT）；SOX -0.67%。",
+      "hypothesis": "聖誕短週低成交下正gamma壓波動、指數續靠近7,400 call wall；長息升穿5%係估值逆風，12/23 PCE決定方向。",
+      "initial": "Dec21 SPY +0.56%、VIX 17.00、SPX收於SquawkFlow flip 7,305之上。",
+      "follow1": -0.38,
+      "follow5": null,
+      "followStatus": "+1: SPY Dec21 731.48→Dec22 728.70 -0.38%；+5 pending (Dec 29)。",
+      "invalidation": "10年期收益率續升而SPX收市跌穿7,305 flip及7,301.33（12/18收市）。"
+    },
+    {
+      "title": "紀錄級四巫日平穩過渡，標普連升三日重上7,300",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18 (publisher date)",
+      "source": "星島（替代來源；華爾街見聞未取得）",
+      "url": "https://www.singtao.ca/7716246/2026-12-18/news-%E7%BE%8E%E8%82%A1%E6%97%A5%E8%AA%8C%EF%BD%9C%E5%9B%9B%E5%B7%AB%E6%97%A5%E6%9C%89%E9%A9%9A%E7%84%A1%E9%9A%AA+3%E5%A4%A7%E6%8C%87%E6%95%B8%E9%BD%8A%E5%8D%87+anthropic%E7%8B%82%E5%8D%8713%25/",
+      "event": "約8.3萬億美元期權到期（Asym Research估算，紀錄），標普+1.46%報7,301.33、納指+1.92%；密大信心終值56.4、通脹預期回落；美光業績後跌逾6%，SOX僅+0.14%；Anthropic +12.8%。",
+      "hypothesis": "到期後gamma重置、空倉回補延續；但Williams仍主張再收緊，12/23 PCE係下一關。",
+      "initial": "Dec18 SPY +1.15%、VIX 17.39（11/23以來最低）、SPX升穿SquawkFlow flip 7,249。",
+      "follow1": 0.56,
+      "follow5": null,
+      "followStatus": "+1: SPY Dec18 727.39→Dec21 731.48 +0.56%；+5 pending (Dec 28)。",
+      "invalidation": "SPX 跌返 7,249 flip 以下並收市低於 7,196.60（12/17 收市）。"
+    },
+    {
+      "title": "美股急彈：標普單日+3.19%，晶片股領漲",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17 (publisher date)",
+      "source": "AP（替代來源；華爾街見聞未取得）",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-b2472dc7c7411c261a8b7c7834f58d33",
+      "event": "標普+3.19%報7,196.60（今年第二大單日升幅），納指+4.14%，羅素2000 +2.34%；NVDA、AMD升逾11%，SOX +8.6%；VIX跌至20.38。",
+      "hypothesis": "負gamma下空倉回補＋12/18月度期權到期前的反彈；未見基本面催化確認，屬技術性反彈假設。",
+      "initial": "Dec17 SPY +3.30%、SOX +8.65%、VIX -14%。",
+      "follow1": 1.15,
+      "follow5": 2.93,
+      "followStatus": "+1: SPY Dec17 719.14→Dec18 727.39 +1.15%；+5: Dec17→Dec24 740.23 +2.93%（complete；未觸及失效位）。",
+      "invalidation": "SPX 回落至 6,974（12/16 收市）以下。"
+    },
+    {
+      "title": "標普單日跌2.9%，近95%成份股下跌",
+      "eventDate": "2026-12-10",
+      "publishedAt": "2026-12-10 (publisher date)",
+      "source": "財華網（替代來源）",
+      "url": "https://fortuneinsight.com/web/instant-news/8298765/%E7%BE%8E%E8%82%A1%EF%BD%9C%E9%80%9A%E8%84%B9%E6%86%82%E6%85%AE%E9%87%8D%E7%87%83-%E7%BE%8E%E8%82%A1%E9%A1%AF%E8%91%97%E4%B8%8B%E6%8C%AB/",
+      "event": "通脹憂慮重燃，標普-2.91%報7,046.57、道指-3.13%、納指-3.03%；近95%成份股下跌，AI股受壓，博通業績強勁逆市上升。",
+      "hypothesis": "加息後點陣圖偏鷹＋AI估值壓力疊加負gamma，觸發廣泛去風險。",
+      "initial": "Dec10 SPY -2.93%、VIX 26.23、DXY +1.0%。",
+      "follow1": 0.25,
+      "follow5": 2.22,
+      "followStatus": "+1: SPY Dec10 703.50→Dec11 705.29 +0.25%；+5: Dec10→Dec17 719.14 +2.22%。",
+      "invalidation": "SPX 收復 7,258（12/9 收市）——12/17 收 7,196.60 未觸發。"
+    },
+    {
+      "title": "聯儲局加息25bp，點陣圖示意2027年再加兩次",
+      "eventDate": "2026-12-09",
+      "publishedAt": "2026-12-10 (publisher date)",
+      "source": "經濟通（替代來源；華爾街見聞12/10早餐未取得）",
+      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?category=usstocksfeature&newsid=419938",
+      "event": "FOMC一致加息至4.00–4.25%，年內第二次；點陣圖2027年底中位數4.6%（再加兩次），中性利率估算升至3.4%。三大指數盤中跌逾1%後收平：標普+0.01%報7,258.07；NVDA +2.28%、美光+11%。",
+      "hypothesis": "鷹派點陣圖已大致定價；沃什稱通脹未惡化令市場收復跌幅，但較長時間高息壓估值。",
+      "initial": "Dec9 SPY +0.05%、VIX 20.73、2Y 4.78%（-5bp）、10Y 4.92%（-9bp）。",
+      "follow1": -2.93,
+      "follow5": -3.95,
+      "followStatus": "+1: SPY Dec9 724.75→Dec10 703.50 -2.93%；+5: Dec9→Dec16 696.15 -3.95%。失效條件（SPX跌穿7,200）已於Dec10觸發。",
+      "invalidation": "2Y 重上 4.86% 以上且 SPX 跌穿 7,200（12/9 盤中低 7,199.59）。"
+    },
+    {
+      "title": "11月非農意外負增長、AI股重挫",
+      "eventDate": "2026-12-04",
+      "publishedAt": "2026-12-04 (publisher date)",
+      "source": "Yahoo香港／鉅亨網（替代來源）",
+      "url": "https://hk.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%9D%9E%E8%BE%B2%E6%84%8F%E5%A4%96%E7%88%86%E5%86%B7-%E8%BC%9D%E9%81%94%E4%B8%8B%E6%AE%BA%E8%BF%918-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C%E8%B6%854-%E8%B2%BB%E5%8D%8A%E5%B4%A9%E9%80%BE6-221448027.html",
+      "event": "11月非農減少6千人（預期+9萬），前兩月大幅下修；NVDA傳或延後季度申報、OpenAI營收不及預期，NVDA跌7.81%，SOX跌6.40%；標普-1.47%報7,297.07、納指-2.37%。",
+      "hypothesis": "就業轉弱未改變加息預期，形成增長放緩＋政策收緊組合，AI估值首當其衝。",
+      "initial": "Dec4 SPY -1.50%、SOX -6.40%、VIX 21.67、BTC 45,409。",
+      "follow1": -0.95,
+      "follow5": -3.13,
+      "followStatus": "+1: SPY Dec4→Dec7 -0.95%；+5: Dec4 728.08→Dec11 705.29 -3.13%。",
+      "invalidation": "SOX 收復 10,002（12/3 收市）。"
+    },
+    {
+      "title": "黃仁勳參院作證；資金由NVDA轉向其他晶片股，比特幣急跌",
+      "eventDate": "2026-12-03",
+      "publishedAt": "2026-12-04 06:38 (Taipei)",
+      "source": "經濟日報（替代來源；華爾街見聞12/4早餐未取得）",
+      "url": "https://money.udn.com/rank/newest/1001",
+      "event": "黃仁勳出席參議院銀行委員會公開聽證；NVDA 盤中低見146.60後收150.57 (-0.76%)。AMD +7.2% 帶動 SOX +3.90% 至10,002；加密技術安全疑慮令比特幣跌逾12%。眾議院情報委員會要求12/9再作證；美聯儲12/9議息、市場已定價加息25bp。",
+      "hypothesis": "晶片板塊由NVDA單一風險轉為板塊內輪動；加密資產下跌反映風險偏好分化而非全面去槓桿。",
+      "initial": "Dec3 SPY +0.04%、SOX +3.90%、NVDA -0.76%、BTC 53,651、VIX 18.46。",
+      "follow1": -1.5,
+      "follow5": -4.83,
+      "followStatus": "+1: SPY Dec3→Dec4 -1.50%；+5: Dec3 739.18→Dec10 703.50 -4.83%。",
+      "invalidation": "SOX 跌返 9,626（12/2收市）以下，或 12/9 議息後 SPX 跌穿 7,297。"
+    },
+    {
+      "title": "黃仁勳承認部分芯片流入中國，AI股再受壓",
+      "eventDate": "2026-12-02",
+      "publishedAt": "2026-12-03 (publisher date)",
+      "source": "鉅亨網（替代來源；華爾街見聞12/3早餐未取得）",
+      "url": "https://news.cnyes.com/news/id/6678805",
+      "event": "黃仁勳12/1眾議院閉門問詢後承認部分芯片被轉運至中國；NVDA -3.16%報151.72，SOX -2.59%；醫療+1.7%撐道指七連升；10年期美債連續兩日高於5%，市場預期下週加息25bp。",
+      "hypothesis": "出口管制風險由個股擴散至AI硬件鏈；高息環境同時壓估值。",
+      "initial": "Dec2 SPY -0.03%、SOX -2.59%、NVDA -3.16%、VIX 18.38、10Y 5.07%。",
+      "follow1": 0.04,
+      "follow5": -1.91,
+      "followStatus": "+1: SPY Dec2→Dec3 +0.04%；+5: Dec2 738.86→Dec9 724.75 -1.91%。",
+      "invalidation": "12/3參議院聽證後NVDA收復156.67（12/1收市）且SOX重上9,883。"
+    },
+    {
+      "title": "12月首日AI反彈延續、油價急升",
+      "eventDate": "2026-12-01",
+      "publishedAt": "2026-12-02 05:35 HKT",
+      "source": "香港01（替代來源）",
+      "url": "https://global.hk01.com/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/60417105/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%94%B6%E5%B8%82%E5%8D%87111%E7%82%B9-%E7%BA%B3%E6%8C%87%E6%B6%A81-31-nvidia%E6%B6%A82-7",
+      "event": "標普+0.81%報7,404.20、納指+1.31%；NVDA +2.70%（黃仁勳稱Megaspeed無走私）；油價升4.8%；美債息抽高，2年期升至4.84%。",
+      "hypothesis": "AI股空倉回補延續，但油價及息率上升形成通脹/加息逆風。",
+      "initial": "Dec1 SPY +0.84%、SOX +4.70%、WTI 86.41、2Y 4.84%。",
+      "follow1": -0.03,
+      "follow5": -1.99,
+      "followStatus": "+1: SPY Dec1→Dec2 -0.03%；+5: Dec1 739.05→Dec8 724.36 -1.99%。",
+      "invalidation": "WTI 回落至 82 以下而 2Y 仍升，或 SPX 跌穿 7,297。"
+    },
+    {
+      "title": "半日市延續反彈，NVDA出口管制陰影未散",
+      "eventDate": "2026-11-27",
+      "publishedAt": "2026-11-27 (publisher date)",
+      "source": "香港經濟日報（替代來源；華爾街見聞11/28早餐未取得）",
+      "url": "https://inews.hket.com/article/4229385/?mtc=20005",
+      "event": "感恩節後半日市：標普+1.60%報7,297.49、納指+2.31%、道指+1.18%，三大指數週升逾5%；彭博報道Blackwell芯片現身與黃樂相關嘅上海數據中心，NVDA早段跌2.5%後收升0.8%；FT報NVDA要求Dell/超微暫停向東南亞四國出貨。",
+      "hypothesis": "空倉回補及超賣反彈推動指數，但NVDA相對落後顯示出口管制/走私風險正在被定價。",
+      "initial": "Nov27 SPY +1.71%、SOX +4.69%、NVDA +0.80%、VIX 23.81。",
+      "follow1": null,
+      "follow5": -0.03,
+      "followStatus": "+1: SPY Nov27 728.32→Nov30 732.92 +0.63%；+5: Nov27→Dec4 728.08 -0.03%。",
+      "invalidation": "SPX 跌返 7,182.78（11/25 收市）以下，或 12/1、12/3 國會聽證後 NVDA 跌穿 141.17 盤中低位。"
+    },
+    {
+      "title": "黃仁勳復職：NVDA單日+31%",
+      "eventDate": "2026-11-23",
+      "publishedAt": "2026-11-23 16:58 ET",
+      "source": "Investopedia（替代來源）",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11232026-12274147",
+      "event": "NVIDIA 董事會復任黃仁勳為CEO；NVDA 收 165.05 (+31.48%)，帶動AI股大升。",
+      "hypothesis": "市場對AI板塊信心高度綁定個人領導；反彈可能屬空倉回補多於基本面重估。",
+      "initial": "Nov23 SPY +4.71%、SOX +14.03%、VIX 26.62。",
+      "follow1": -0.49,
+      "follow5": 2.32,
+      "followStatus": "+1: SPY Nov23 722.29→Nov24 718.78 -0.49%；+5: Nov23→Dec1 739.05 +2.32%。",
+      "invalidation": "NVDA 跌穿 11/20 收市 125.53 或 SOX 跌穿 8,408.59。"
+    },
+    {
+      "title": "晶片股重挫、資金轉防守",
+      "eventDate": "2026-11-24",
+      "publishedAt": "2026-11-25 (publisher date)",
+      "source": "華爾街見聞早餐FM（網易轉載）",
+      "url": "https://www.163.com/dy/article/LCIHFOH205198NMR.html",
+      "event": "復職反彈只維持一日；費半跌7.88%，NVDA跌5.86%，Anthropic跌破IPO價；醫療+2.88%、必需消費+1.73%領漲；關稅消息打壓情緒。",
+      "hypothesis": "資金由AI硬件輪動至防守板塊；屬假設，ETF回報不等於資金流。",
+      "initial": "Nov24 SOX 8,832.50 (-7.88%)、SPY -0.49%。",
+      "follow1": -0.29,
+      "follow5": 2.79,
+      "followStatus": "+1: SPY Nov24→Nov25 -0.29%；+5: Nov24 718.78→Dec2 738.86 +2.79%。",
+      "invalidation": "SOX 收復 11/23 收市 9,588 並連續跑贏 SPY。"
+    },
+    {
+      "title": "S&P 將 NVIDIA 評級列入負面觀察",
+      "eventDate": "2026-11-25",
+      "publishedAt": "2026-11-26 (publisher date)",
+      "source": "中新經緯（東方財富轉載）",
+      "url": "https://finance.eastmoney.com/a/202611263939964673.html",
+      "event": "標普全球評級將NVIDIA 'AA' 評級列入信用觀察負面；NVDA 收跌3.91%；標普500 -0.25% 至 7,182.78。",
+      "hypothesis": "AI龍頭信用風險定價上升，可能拖累AI融資鏈。",
+      "initial": "Nov25 NVDA 149.30、SOX 8,774.86、HY OAS 372bp (Nov 24)。",
+      "follow1": 1.71,
+      "follow5": 3.14,
+      "followStatus": "+1: SPY Nov25 716.70→Nov27 728.32 +1.62%；+5: Nov25→Dec3 739.18 +3.14%（NVDA 149.30→150.57 +0.85%）。",
+      "invalidation": "NVDA 收復 155.38 且信用利差收窄。"
+    },
+    {
+      "title": "AI業績利好未能止跌：事後回顧",
+      "eventDate": "2026-11-18",
+      "publishedAt": "2026-11-21 retrospective",
+      "source": "WallStreetCN / provider daily closes",
+      "url": "https://wallstreetcn.com/articles/3786423",
+      "event": "華爾街見聞回顧指NVIDIA (NVDA) 業績與指引超預期仍未扭轉AI賣壓，市場焦點轉向融資及資本回報。唔將來源敘事當已證實單一因果。",
+      "hypothesis": "若利好無法帶來相對強勢，AI硬件趨勢修復可能需更長時間。",
+      "initial": "Nov18 SPY -0.31%、SMH -0.12%（provider close-to-close）；選Nov18作業績後完整交易日，並非消息公布瞬間反應。",
+      "follow1": -1.96,
+      "follow5": -1.85,
+      "followStatus": "+1: SPY Nov18 730.20→Nov19 715.87 -1.96%; +5: Nov18→Nov25 716.70 -1.85% (provider close).",
+      "invalidation": "SMH重新收復業績後交易日高位並出現持續相對SPY改善；高位未核實，未宣稱觸發。"
+    },
+    {
+      "title": "期權到期日：負gamma模型與急跌",
+      "eventDate": "2026-11-20",
+      "publishedAt": "2026-11-20 08:15 ET snapshot",
+      "source": "SquawkFlow / provider closes",
+      "url": "https://squawkflow.com/gex",
+      "event": "SquawkFlow盤前以Nov19已結算OI計算SPX GEX -$113.29B/1% move；唔係到期後收市倉位。",
+      "hypothesis": "在模型dealer-side假設成立時，負gamma可能放大波動；到期後須重新評估，不能直接沿用到下週。",
+      "initial": "Nov20 SPY -3.64%、VIX收35.89、SOX跌10.73%；同時出現不證明gamma單獨造成跌市。",
+      "follow1": 4.71,
+      "follow5": null,
+      "followStatus": "+1: SPY Nov20 689.81→Nov23 722.29 +4.71%；+5 pending (Nov 30 close)。",
+      "invalidation": "新一期同口徑OI模型轉正、波動回落且價格穩定會弱化放大假設；必須等到期後新快照。"
+    },
+    {
+      "title": "調查低現金與價格恐慌並存",
+      "eventDate": "2026-11-20",
+      "publishedAt": "2026-11-20 report",
+      "source": "BofA via Investing.com / Yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/2-questions-decide-risk-assets-135611700.html",
+      "event": "BofA週報Bull & Bear 7.1；11月FMS現金3.6%。截至Nov18股票基金流入$66.6B，唔等於所有投資者都已去槓桿。",
+      "hypothesis": "情緒恐慌與機構低現金可以並存；單靠恐慌指標未足確認持倉已完全出清。",
+      "initial": "Nov20 SPY -3.64%；FMS觀察期Nov6-12與基金流量截至Nov18，不能歸因為當日交易。",
+      "follow1": 4.71,
+      "follow5": null,
+      "followStatus": "+1: SPY Nov20 689.81→Nov23 722.29 +4.71%；+5 pending (Nov 30 close)。",
+      "invalidation": "更新FMS現金回升、相同樣本槓桿下降兼市場廣度穩定，會削弱低現金脆弱性假設；唔用貨幣基金流入替代FMS。"
+    }
+  ],
+  "refresh": {
+    "mode": "manual evidence-based data refresh only; no code, schedule or scoring policy change",
+    "lastAttempt": "2026-12-26 daily (Dec 24 half-day close) + full weekly (week Dec 18–24, 1M base Nov 24). Dec 23–25 daily runs did not execute.",
+    "errors": [
+      "CTA percentile/AUM/vol-target and constituent breadth remain unverified.",
+      "Hedge fund latest leverage is a November MTD report, not a verified Nov20-versus-Nov13 weekly pair.",
+      "Legacy regime score formulas not fully verified; colour is provisional.",
+      "Price-return basis unverified; SPY/VOO weekly difference 0.22pp retained and disclosed."
+    ]
+  }
+}
